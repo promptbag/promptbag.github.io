@@ -104,7 +104,9 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .pcard .pp{margin-top:8px;font-family:var(--display);font-weight:900;font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}
 .pcard .pp small{font-size:15px;font-weight:700;color:var(--mute);margin-inline-start:6px}
 .pcard .acts{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
-.pcard .btn{min-height:44px;padding:0 22px;font-size:15.5px}
+.pcard .btn{min-height:44px;padding:0 22px;font-size:15.5px;text-align:center;line-height:1.5}
+.pcard .btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--sun);box-shadow:none;padding:6px 14px}
+@media (max-width:480px){.pcard{grid-template-columns:80px 1fr;gap:14px;padding:16px}.pcard img{width:80px;height:108px}.pcard .btn{padding:6px 14px}}
 @media (min-width:820px){.duo .cards{grid-template-columns:1fr 1fr;gap:22px}.pcard{grid-template-columns:128px 1fr;padding:22px}.pcard img{width:128px;height:172px}}
 </style>
 <section class="duo" id="gift" aria-labelledby="gift-h" style="padding-bottom:0"><div class="wrap">
@@ -114,7 +116,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
       <span class="tag">هدية مجانية</span>
       <h3 id="gift-h">أول خدمة لك: ٥ برومبتات</h3>
       <p class="what">ملف PDF من رحلة العمل الحر: تختار خدمة، تتأكد من الطلب عليها، تحوّلها إلى باقات، تحسب سعرك، وتكتب نبذتك. تكفي نسخة ChatGPT المجانية.</p>
-      <div class="acts"><a class="btn" href="gift-first-service.pdf" download="أول خدمة لك.pdf">نزّل الهدية</a><a class="ghost" href="gift-first-service.pdf">افتحها هنا</a></div>
+      <div class="acts"><a class="btn" href="gift-first-service.pdf" download="أول خدمة لك.pdf">نزّل الهدية</a><a class="btn alt" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%C2%AB%D8%A3%D9%88%D9%84%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%84%D9%83%3A%20%D9%A5%20%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%D8%A7%D8%AA%C2%BB.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">أرسل لي الهدية بالواتساب</a><a class="ghost" href="gift-first-service.pdf">افتحها هنا</a></div>
     </div>
   </article>
 </div></section>
@@ -138,7 +140,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
         <h3>كلاود+ : رحلة المساعد الإداري</h3>
         <p class="what">تبني لمكتب صغير مساعدًا على Claude للبريد والملخصات والملفات والمستحقات، ثم تعرضه عليه خدمةً.</p>
         <p class="pp">٩٩<small>ر.س</small></p>
-        <div class="acts"><a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.">اطلبه عبر واتساب</a><a class="ghost" href="#claude">التفاصيل</a></div>
+        <div class="acts"><a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">اطلبه عبر واتساب</a><a class="ghost" href="#claude">التفاصيل</a></div>
       </div>
     </article>
   </div>
@@ -206,13 +208,13 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .jcard::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,9,13,.97) 0%,rgba(5,9,13,.92) 56%,rgba(5,9,13,0) 74%)}
 .count{position:absolute;z-index:1;top:12px;inset-inline-start:14px;font-family:var(--display);font-weight:900;font-size:14px;color:var(--ink);background:rgba(0,0,0,.55);border-radius:6px;padding:0 10px;font-variant-numeric:tabular-nums}
 .pick{position:absolute;z-index:1;top:12px;inset-inline-end:14px;font-weight:800;font-size:13px;color:var(--coal);background:var(--sun);border-radius:6px;padding:0 10px}
-.jtxt{position:relative;z-index:1;padding:18px 20px 20px;display:grid;gap:8px}
+.jtxt{position:relative;z-index:1;padding:12px 20px 14px;display:grid;gap:8px}
 .jtxt h3{font-size:clamp(22px,5.8vw,27px)}
 .finish{padding-inline-start:12px;border-inline-start:3px solid var(--sun);font-weight:600;font-size:15px;line-height:1.7}
 .goal{font-size:13.5px;line-height:1.7;color:var(--mute)} .goal span{font-weight:800;color:var(--ink)}
 .finish span{display:block;font-size:13px;font-weight:800;color:var(--sun)}
 .meta{font-size:13.5px;color:var(--mute)}
-.pickone{justify-self:start;margin-top:2px;font-weight:800;font-size:14.5px;text-decoration:none;color:var(--coal);background:var(--sun);border-radius:999px;padding:3px 16px}
+.pickone{justify-self:start;display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:2px;font-weight:800;font-size:14.5px;line-height:1.5;text-align:center;text-decoration:none;color:var(--coal);background:var(--sun);border-radius:999px;padding:0 18px}
 </style>
 <section class="journeys" id="journeys">
   <div class="wrap rv"><h2>خمس رحلات. اختر واحدة</h2><p class="sub">لكل رحلة قائمة بما ستنجزه بيدك، وخطة تنفيذ من ثلاثين يومًا. موعد أول بيع أو عميل يحدده السوق.</p></div>
@@ -341,7 +343,6 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .ticket h2{font-size:28px;color:var(--coal)}
 .price{font-family:var(--display);font-weight:900;font-size:clamp(64px,19vw,92px);line-height:1.05;font-variant-numeric:tabular-nums}
 .price small{font-size:.24em;font-weight:800;margin-inline-start:10px}
-.after{font-weight:600;color:#5B5346}
 .perf{position:relative;height:0;margin:16px -24px;border-top:2px dashed rgba(23,17,10,.28)}
 .perf::before,.perf::after{content:"";position:absolute;top:-15px;width:28px;height:28px;border-radius:999px;background:#0A0E12}
 .perf::before{inset-inline-start:-14px} .perf::after{inset-inline-end:-14px}
@@ -377,25 +378,24 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 </style>
 <section class="order" id="order"><div class="wrap">
   <div class="ticket rv">
-    <p class="k">سعر الإطلاق لأول ٥٠ مشتريًا</p>
+    <p class="k">سعر الإطلاق</p>
     <h2>اختر طلبك</h2>
     <div class="opts" role="radiogroup" aria-label="اختر طلبك">
-      <label class="opt best"><input type="radio" name="o" value="all" checked data-name="الحقيبة كاملة" data-price="١٩٩" data-after="٣٧٥" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20199%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7."><span class="dot"></span>
+      <label class="opt best"><input type="radio" name="o" value="all" checked data-name="الحقيبة كاملة" data-price="١٩٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20199%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span>
         <span class="nm">الحقيبة كاملة<small>الدليل والرحلات الخمس وقوالبها وأمثلتها</small></span><span class="pr">١٩٩</span></label>
       <p class="grp"><span>أو رحلة واحدة</span><span>٤٩ ر.س للرحلة</span></p>
-      <label class="opt"><input type="radio" name="o" value="j1" data-name="رحلة صناعة المحتوى والسوشيال ميديا" data-price="٤٩" data-after="٩٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7."><span class="dot"></span><span class="nm">صناعة المحتوى والسوشيال ميديا</span><span class="pr">٤٩</span></label>
-      <label class="opt"><input type="radio" name="o" value="j2" data-name="رحلة العمل الحر وبيع الخدمات" data-price="٤٩" data-after="٩٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%20%D9%88%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7."><span class="dot"></span><span class="nm">العمل الحر وبيع الخدمات</span><span class="pr">٤٩</span></label>
-      <label class="opt"><input type="radio" name="o" value="j3" data-name="رحلة التجارة الإلكترونية والمنتجات الرقمية" data-price="٤٩" data-after="٩٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7."><span class="dot"></span><span class="nm">التجارة الإلكترونية والمنتجات الرقمية</span><span class="pr">٤٩</span></label>
-      <label class="opt"><input type="radio" name="o" value="j4" data-name="رحلة التسويق والإعلانات والمبيعات" data-price="٤٩" data-after="٩٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7."><span class="dot"></span><span class="nm">التسويق والإعلانات والمبيعات</span><span class="pr">٤٩</span></label>
-      <label class="opt"><input type="radio" name="o" value="j5" data-name="رحلة الأتمتة والوكلاء وبناء المشاريع" data-price="٤٩" data-after="٩٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%A3%D8%AA%D9%85%D8%AA%D8%A9%20%D9%88%D8%A7%D9%84%D9%88%D9%83%D9%84%D8%A7%D8%A1%20%D9%88%D8%A8%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7."><span class="dot"></span><span class="nm">الأتمتة والوكلاء وبناء المشاريع</span><span class="pr">٤٩</span></label>
+      <label class="opt"><input type="radio" name="o" value="j1" data-name="رحلة صناعة المحتوى والسوشيال ميديا" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">صناعة المحتوى والسوشيال ميديا</span><span class="pr">٤٩</span></label>
+      <label class="opt"><input type="radio" name="o" value="j2" data-name="رحلة العمل الحر وبيع الخدمات" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%20%D9%88%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">العمل الحر وبيع الخدمات</span><span class="pr">٤٩</span></label>
+      <label class="opt"><input type="radio" name="o" value="j3" data-name="رحلة التجارة الإلكترونية والمنتجات الرقمية" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">التجارة الإلكترونية والمنتجات الرقمية</span><span class="pr">٤٩</span></label>
+      <label class="opt"><input type="radio" name="o" value="j4" data-name="رحلة التسويق والإعلانات والمبيعات" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">التسويق والإعلانات والمبيعات</span><span class="pr">٤٩</span></label>
+      <label class="opt"><input type="radio" name="o" value="j5" data-name="رحلة الأتمتة والوكلاء وبناء المشاريع" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%A3%D8%AA%D9%85%D8%AA%D8%A9%20%D9%88%D8%A7%D9%84%D9%88%D9%83%D9%84%D8%A7%D8%A1%20%D9%88%D8%A8%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">الأتمتة والوكلاء وبناء المشاريع</span><span class="pr">٤٩</span></label>
     </div>
     <p class="five">الرحلات الخمس منفردة بـ٢٤٥ ر.س، والحقيبة كاملة بـ١٩٩ ومعها الدليل.</p>
     <div class="perf" aria-hidden="true"></div>
     <p class="sel">طلبك: <b id="pn">الحقيبة كاملة</b></p>
     <p class="price" id="pv">١٩٩<small>ر.س</small></p>
-    <p class="after" id="pa">بعد أول ٥٠ مشتريًا: ٣٧٥ ر.س</p>
     <p class="sel">المنتج ملفات رقمية، وما فيه استرجاع بعد التسليم. وإذا وصلك ملف خربان أو ما انفتح، نرسله لك من جديد.</p>
-    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20199%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.">اطلب عبر واتساب</a>
+    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20199%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">اطلب عبر واتساب</a>
     <p class="one">١) تضغط الزر فيفتح واتساب برسالة جاهزة فيها طلبك. ٢) تصلك طريقة الدفع في المحادثة. ٣) بعد تأكيد الدفع تصلك الملفات في المحادثة نفسها.</p>
     <p class="num">واتساب الطلبات: <span dir="ltr">+966 57 533 8888</span></p>
   </div>
@@ -412,7 +412,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
     <p class="sel">طلبك: <b>كلاود+</b></p>
     <p class="price">٩٩<small>ر.س</small></p>
     <p class="sel">المنتج ملفات رقمية، وما فيه استرجاع بعد التسليم. وإذا وصلك ملف خربان أو ما انفتح، نرسله لك من جديد.</p>
-    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.">اطلبه عبر واتساب</a>
+    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">اطلبه عبر واتساب</a>
     <p class="one">نفس طريقة الطلب: رسالة جاهزة في واتساب، ثم طريقة الدفع، ثم الملفات في المحادثة نفسها.</p>
     <a class="more" href="#claude">التفاصيل كاملة</a>
   </div>
@@ -493,7 +493,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
   <div class="ask rv">
     <p style="font-size:30px;font-weight:800;margin:0 0 12px">السعر: ٩٩ ر.س</p>
     <p class="fine" style="margin-top:0">المنتج ملفات رقمية، وما فيه استرجاع بعد التسليم. وإذا وصلك ملف خربان أو ما انفتح، نرسله لك من جديد.</p>
-    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.">اطلبه عبر واتساب</a>
+    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">اطلبه عبر واتساب</a>
   </div>
   <p class="fine">الأمثلة داخل الكتاب نماذج توضيحية، وليست نتائج عملاء. Claude علامة لشركة Anthropic، و Gmail و Drive و Google Sheets علامات لشركة Google، وهذا المنتج غير تابع لأي منهما.</p>
 </div></section>
@@ -508,7 +508,8 @@ footer{padding:26px 0 34px;border-top:1px solid var(--line);font-size:13.5px;lin
 footer b{display:block;font-family:var(--display);font-weight:900;font-size:18px;color:var(--ink)}
 .buybar{position:fixed;z-index:35;bottom:0;inset-inline:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px 12px;background:rgba(5,9,13,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
 .buybar span{font-size:14px;line-height:1.5;color:var(--mute)} .buybar span b{display:block;font-family:var(--display);font-weight:900;font-size:19px;color:var(--ink);font-variant-numeric:tabular-nums}
-.buybar .btn{min-height:48px;padding:0 30px}
+.buybar>span{min-width:0}
+.buybar .btn{flex:none;white-space:nowrap;min-height:48px;padding:0 30px}
 @media (min-width:820px){.buybar{display:none}}
 </style>
 <section class="faq" id="faq"><div class="wrap rv">
@@ -535,18 +536,32 @@ footer b{display:block;font-family:var(--display);font-weight:900;font-size:18px
 
 <script>
 (() => {
-  const wa = document.querySelector('.ticket a.btn'), pv = document.getElementById('pv'), pa = document.getElementById('pa'), pn = document.getElementById('pn');
+  const wa = document.querySelector('.ticket a.btn'), pv = document.getElementById('pv'), pn = document.getElementById('pn');
   const upd = () => { const c = document.querySelector('input[name="o"]:checked'); if (!c || !wa) return;
-    wa.href = c.dataset.href; pv.firstChild.nodeValue = c.dataset.price; pn.textContent = c.dataset.name;
-    pa.textContent = 'بعد أول ٥٠ مشتريًا: ' + c.dataset.after + ' ر.س'; };
+    wa.href = c.dataset.href; pv.firstChild.nodeValue = c.dataset.price; pn.textContent = c.dataset.name; };
   document.querySelectorAll('input[name="o"]').forEach(o => o.addEventListener('change', upd));
   document.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => { const o = document.querySelector('input[name="o"][value="' + a.dataset.pick + '"]'); if (o) { o.checked = true; upd(); } }));
   upd();
 })();
-/* the sticky bar shows the bag price: hide it while the product cards, the order cards or the separate product are on screen */
-(() => { const bar = document.querySelector('.buybar'), els = ['products', 'order', 'claude'].map(id => document.getElementById(id)).filter(Boolean); if (!bar || !els.length || !('IntersectionObserver' in window)) return;
-  const on = new Set(); const io = new IntersectionObserver(es => { for (const e of es) { if (e.isIntersecting) on.add(e.target); else on.delete(e.target); } bar.style.display = on.size ? 'none' : ''; }, {rootMargin: '0px 0px -25% 0px'});
-  els.forEach(el => io.observe(el)); })();
+/* sticky bar: shows the bag price, and hides while the product cards, the order cards or the separate product are on screen.
+   One exception: in the order card, while the WhatsApp button is still below the screen, it shows the chosen item and jumps to that button. */
+(() => { const bar = document.querySelector('.buybar'), ticket = document.querySelector('#order .ticket'), wa = ticket && ticket.querySelector('a.btn');
+  if (!bar || !wa) return;
+  const label = bar.querySelector('span'), price = label.querySelector('b'), go = bar.querySelector('a.btn');
+  const bag = [label.firstChild.nodeValue, price.textContent, go.textContent];
+  const els = ['products', 'order', 'claude'].map(id => document.getElementById(id)).filter(Boolean);
+  let finishing = false;
+  const onScreen = el => { const r = el.getBoundingClientRect(); return r.top < innerHeight * .75 && r.bottom > 0; };
+  const paint = () => {
+    const c = document.querySelector('input[name="o"]:checked');
+    finishing = !!c && onScreen(ticket) && wa.getBoundingClientRect().bottom > innerHeight - 90;
+    const t = finishing ? [c.dataset.name, c.dataset.price + ' ' + bag[1].slice(-3), 'أكمل طلبك'] : bag;
+    label.firstChild.nodeValue = t[0]; price.textContent = t[1]; go.textContent = t[2];
+    bar.style.display = !finishing && els.some(onScreen) ? 'none' : ''; };
+  go.addEventListener('click', ev => { if (!finishing) return; ev.preventDefault(); wa.scrollIntoView({block: 'center'}); });
+  addEventListener('scroll', paint, {passive: true}); addEventListener('resize', paint);
+  document.querySelectorAll('input[name="o"]').forEach(o => o.addEventListener('change', paint));
+  paint(); })();
 document.querySelectorAll('.nav[data-for]').forEach(nav => {
   const reel = document.getElementById(nav.dataset.for); if (!reel) return;
   const items = [...reel.children];
