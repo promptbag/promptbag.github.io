@@ -3,574 +3,608 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>شنطة البرومبت</title>
-<meta name="description" content="خمس رحلات عملية بالذكاء الاصطناعي، من أول برومبت إلى عرض جاهز للسوق. ٣٠٠ برومبت جاهز في ستة كتب، للمبتدئ تمامًا.">
-<meta name="theme-color" content="#05090D">
-<link rel="canonical" href="https://promptbag.github.io/">
+<title>مكتبك الافتراضي | موظفينك الجدد… ولا واحد فيهم بشر</title>
+<meta name="description" content="نبني لك مكتب افتراضي بفريق ذكاء اصطناعي مصمّم على نشاطك، مع أتمتة كاملة: واتساب، دفع، فواتير، محاسبة، ضرايب، وتسويق وإعلانات. وأنت تعتمد. معاينة مجانية قبل التعاقد.">
+<meta property="og:title" content="موظفينك الجدد… ولا واحد فيهم بشر">
+<meta property="og:description" content="الشغل عليهم، والقرار عندك. معاينة مجانية قبل التعاقد.">
+<meta property="og:image" content="og.jpg">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="ar_SA">
-<meta property="og:title" content="شنطة البرومبت">
-<meta property="og:description" content="خمس رحلات عملية بالذكاء الاصطناعي، من أول برومبت إلى عرض جاهز للسوق. ٣٠٠ برومبت جاهز في ستة كتب، للمبتدئ تمامًا.">
-<meta property="og:url" content="https://promptbag.github.io/">
-<meta property="og:image" content="https://promptbag.github.io/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0d12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{ /* a film that scrolls: one dawn scene, title-card type, swipeable reels, the price as a cinema ticket */
-  --night:#05090D; --deep:#0B141B; --ink:#F4EFE4; --mute:#A6B4BA; --sun:#F2B35C; --sea:#4C9AA8; --line:rgba(244,239,228,.13); --paper:#F4EFE4; --coal:#17110A;
-  --display:'Cairo','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif; --body:'Cairo','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif; color-scheme:dark }
-*{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;overflow-x:clip;background:var(--night);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;padding-bottom:76px}
-img{max-width:100%;height:auto;display:block} a{color:inherit} p{margin:0} ul,ol,dl,dd{margin:0;padding:0;list-style:none}
-.wrap{width:min(1040px,100% - 40px);margin-inline:auto}
-h1,h2,h3{font-family:var(--display);font-weight:900;line-height:1.35;margin:0;text-wrap:balance}
-h2{font-size:clamp(28px,7vw,48px)} .sub{margin-top:8px;color:var(--mute)}
-section{padding:64px 0;scroll-margin-top:60px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;background:var(--sun);color:var(--coal);font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 10px 34px rgba(242,179,92,.26);transition:transform .18s ease,box-shadow .18s ease}
-.btn:active{transform:scale(.97)} .btn.off{background:transparent;color:inherit;opacity:.7;border:1.5px dashed currentColor;box-shadow:none}
-.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 16px;scroll-padding-inline:20px;scrollbar-width:none} .reel::-webkit-scrollbar{display:none}
-.nav{display:flex;justify-content:center;gap:10px;margin-top:4px}
-.nav button{width:48px;height:48px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:20px;line-height:1;cursor:pointer;transition:background .18s ease} .nav button:active{background:rgba(244,239,228,.12)}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-@keyframes rv{from{opacity:.5;transform:translateY(22px)}to{opacity:1;transform:none}}
-@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}
-@media (min-width:820px){body{padding-bottom:0} section{padding:92px 0}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important} html{scroll-behavior:auto}}
+:root{
+  --bg:#0a0d12; --bg2:#0f141b; --card:#131a23; --card2:#18212c; --line:rgba(255,255,255,.08);
+  --ink:#f4efe6; --mut:#a3acb8; --dim:#7b8592;
+  --gold:#f2b35c; --gold2:#c9822e; --green:#3ddc84; --blue:#7aa7ff; --red:#ff6b6b;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Cairo",Tahoma,system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.25;font-weight:800}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
+.gold{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1b1206;box-shadow:0 10px 30px rgba(242,179,92,.25)}
+.btn-gold:hover{box-shadow:0 14px 40px rgba(242,179,92,.38)}
+.btn-ghost{border:1px solid rgba(255,255,255,.18);color:var(--ink)}
+.btn-ghost:hover{background:rgba(255,255,255,.06)}
+.btn svg{flex:none}
+.logo{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1b1206;font-weight:800;font-size:21px}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:rgba(10,13,18,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;text-decoration:none;margin-inline-end:auto}
+.nav{display:flex;gap:4px}
+.nav a{text-decoration:none;color:var(--mut);font-weight:600;font-size:15px;padding:8px 12px;border-radius:10px}
+.nav a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+.brand{white-space:nowrap}
+@media(max-width:900px){.nav{display:none}}
+@media(max-width:760px){.top .btn{display:none}}
+
+/* hero */
+.hero{position:relative;padding:clamp(40px,7vw,90px) 0 40px;background:
+  radial-gradient(800px 400px at 85% 0%,rgba(242,179,92,.13),transparent 60%),
+  radial-gradient(700px 500px at 0% 30%,rgba(122,167,255,.08),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid rgba(242,179,92,.35);color:var(--gold);font-weight:700;font-size:14px;background:rgba(242,179,92,.06)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(61,220,132,.18)}
+.hero h1{font-size:clamp(36px,6.2vw,72px);margin:18px 0 18px;letter-spacing:-.5px}
+.hero .lead{font-size:clamp(17px,2vw,21px);color:#cfd5dd;max-width:760px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;color:var(--mut);font-size:15px;font-weight:600}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust svg{color:var(--green);flex:none}
+
+/* office scene */
+.scene{position:relative;margin-top:44px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#06080b;box-shadow:0 40px 100px rgba(0,0,0,.55)}
+.scene img{width:100%;height:auto}
+.scene::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(10,13,18,0) 70%,rgba(10,13,18,.55))}
+.pin{position:absolute;transform:translate(-50%,-115%);z-index:2;display:flex;align-items:center;gap:8px;padding:6px 12px 6px 8px;border-radius:14px;background:rgba(12,16,22,.86);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.pin .av{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;color:#10131a}
+.pin b{display:block;font-size:14px;line-height:1.2}
+.pin small{display:block;font-size:12px;line-height:1.3;color:var(--mut)}
+.pin small em{font-style:normal;font-weight:700}
+.pin .task{display:block;font-size:12px;color:#e8e2d6;max-width:230px;overflow:hidden;text-overflow:ellipsis}
+.pin::after{content:"";position:absolute;bottom:-6px;left:50%;width:10px;height:10px;transform:translateX(-50%) rotate(45deg);background:rgba(12,16,22,.86);border-right:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-inline-start:4px;vertical-align:1px;animation:blink 1.8s infinite}
+@keyframes blink{50%{opacity:.35}}
+.scene-cap{position:absolute;z-index:3;bottom:12px;right:14px;left:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px;color:#d9d4cb}
+.scene-cap span{background:rgba(0,0,0,.5);padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+@media(max-width:760px){.pin .task{display:none}.pin{padding:4px 9px 4px 6px;gap:6px}.pin .av{width:22px;height:22px;font-size:11px}.pin b{font-size:12px}.pin small{font-size:10.5px}.pin::after{display:none}}
+@media(max-width:560px){.pin.hide-sm{display:none}.scene-cap{position:static;padding:10px 12px;background:#0d1117}.scene::after{display:none}}
+
+/* sections */
+section.s{padding:clamp(64px,9vw,110px) 0}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{max-width:760px;margin-bottom:40px}
+.sh .eyebrow{color:var(--gold);font-weight:700;font-size:15px;margin-bottom:10px;display:block}
+.sh h2{font-size:clamp(28px,4vw,46px)}
+.sh p{color:var(--mut);margin-top:14px;font-size:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--mut)}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;background:rgba(242,179,92,.1);color:var(--gold)}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;counter-reset:f}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 18px}
+.step::before{counter-increment:f;content:counter(f,arabic-indic);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(242,179,92,.12);color:var(--gold);font-weight:800;margin-bottom:12px}
+.step b{display:block;font-size:17px;margin-bottom:4px}
+.step span{color:var(--mut);font-size:15px;line-height:1.6;display:block}
+.step.you{border-color:rgba(242,179,92,.45);background:linear-gradient(180deg,rgba(242,179,92,.09),var(--card))}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.flow{grid-template-columns:1fr}}
+
+/* decision mockup */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.split>*{min-width:0}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}}
+.ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;color:#d7dce3}
+.ticks svg{flex:none;margin-top:5px;color:var(--green)}
+.panel{background:linear-gradient(180deg,#121922,#0d1218);border:1px solid rgba(242,179,92,.25);border-radius:26px;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.panel-h{display:flex;justify-content:space-between;align-items:center;padding:4px 6px 14px;color:var(--mut);font-size:14px;font-weight:600}
+.panel-h b{color:var(--ink);font-size:17px}
+.mem{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+.mem .av{width:48px;height:48px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:20px;color:#12151b;box-shadow:0 0 0 3px rgba(0,0,0,.4),0 0 0 5px var(--ring)}
+.mem .who{flex:1;min-width:0}
+.mem .who b{font-size:17px}
+.mem .who b small{color:var(--mut);font-weight:600;font-size:14px;margin-inline-start:6px}
+.mem .who span{display:block;color:#cfd5dd;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+.b-work{color:var(--green);background:rgba(61,220,132,.1);border:1px solid rgba(61,220,132,.3)}
+.b-meet{color:var(--blue);background:rgba(122,167,255,.1);border:1px solid rgba(122,167,255,.3)}
+.b-coffee{color:var(--gold);background:rgba(242,179,92,.1);border:1px solid rgba(242,179,92,.3)}
+.decide{border:1px solid rgba(255,107,107,.35);background:linear-gradient(180deg,rgba(255,107,107,.07),rgba(255,107,107,.02));border-radius:18px;padding:18px;margin-top:14px}
+.decide .lbl{color:var(--red);font-weight:700;font-size:14px}
+.decide b{display:block;font-size:19px;margin:4px 0 2px}
+.decide .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.decide span{color:var(--mut);font-size:14px}
+.decide .opts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.decide .opts i{font-style:normal;font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16)}
+.decide .opts i.on{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1b1206;border-color:transparent}
+.note{color:var(--dim);font-size:13px;margin-top:12px;text-align:center}
+
+/* team tabs */
+.core{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:34px}
+@media(max-width:1000px){.core{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.core{grid-template-columns:1fr}}
+.core .card{padding:20px}
+.core .card b{display:block;font-size:18px;margin-bottom:4px}
+.core .card span{color:var(--mut);font-size:15px;line-height:1.6;display:block}
+.role-tag{display:inline-block;font-size:12px;font-weight:700;color:var(--gold);margin-bottom:8px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;font:inherit;font-size:15px;font-weight:700;color:var(--mut);background:transparent;border:1px solid var(--line);border-radius:999px;padding:9px 18px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--ink);color:#11151b;border-color:var(--ink)}
+.agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.agents{grid-template-columns:1fr}}
+.agent{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.agent .ah{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.agent .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:18px;color:#12151b;background:linear-gradient(135deg,#ffd8a0,var(--gold2))}
+.agent .ah b{display:block;font-size:18px;line-height:1.3}
+.agent .ah small{color:var(--mut);font-size:14px}
+.agent ul{margin:0;padding-inline-start:18px;color:#d7dce3;font-size:15.5px;display:grid;gap:4px}
+.agent .ask{margin-top:14px;font-size:14px;color:var(--gold);background:rgba(242,179,92,.07);border:1px solid rgba(242,179,92,.2);border-radius:10px;padding:8px 12px}
+
+/* cams */
+.cams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+@media(max-width:800px){.cams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cam{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:900/604;background:#06080b}
+.cam img{width:100%;height:100%;object-fit:cover}
+.cam span{position:absolute;top:10px;right:10px;font-size:13px;font-weight:700;background:rgba(0,0,0,.55);padding:3px 10px;border-radius:999px}
+
+/* honesty */
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.tiers{grid-template-columns:1fr}}
+.tier{border-radius:var(--r);padding:24px;border:1px solid var(--line);background:var(--card)}
+.tier h3{font-size:19px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.tier ul{margin:0;padding-inline-start:18px;color:#d7dce3;display:grid;gap:6px;font-size:15.5px}
+.t-ok h3{color:var(--green)} .t-ask h3{color:var(--gold)} .t-no h3{color:var(--red)}
+.t-ask{border-color:rgba(242,179,92,.3)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-top:16px}
+.fact{background:rgba(255,255,255,.025);border:1px dashed rgba(255,255,255,.14);border-radius:var(--r);padding:20px}
+.fact b{display:block;font-size:17px;margin-bottom:6px}
+.fact p{color:var(--mut);font-size:15.5px}
+
+/* process */
+.proc{display:grid;gap:12px;max-width:860px}
+.pr{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.pr .n{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-weight:800;font-size:22px;background:rgba(242,179,92,.1);color:var(--gold)}
+.pr b{display:block;font-size:19px;margin-bottom:2px}
+.pr p{color:var(--mut);font-size:15.5px}
+.pr .free{display:inline-block;font-size:12.5px;font-weight:800;color:#10131a;background:var(--green);border-radius:999px;padding:1px 10px;margin-inline-start:8px;vertical-align:3px}
+
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:960px}
+@media(max-width:760px){.prices{grid-template-columns:1fr}}
+.price{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:14px}
+.price.main{border-color:rgba(242,179,92,.45);background:linear-gradient(180deg,rgba(242,179,92,.08),var(--card) 55%)}
+.price .lbl{color:var(--gold);font-weight:700;font-size:15px}
+.price .amt{font-size:52px;font-weight:800;line-height:1}
+.price .amt small{font-size:20px;color:var(--mut);font-weight:700;margin-inline-start:6px}
+.price ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;color:#d7dce3;font-size:15.5px}
+.price li{display:flex;gap:10px}
+.price li svg{flex:none;margin-top:5px;color:var(--green)}
+.price .btn{margin-top:auto}
+.pnote{color:var(--mut);font-size:15px;margin-top:18px;max-width:960px}
+
+/* proof */
+.proof{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;background:linear-gradient(135deg,rgba(242,179,92,.08),rgba(122,167,255,.05));border:1px solid rgba(242,179,92,.25);border-radius:26px;padding:clamp(22px,4vw,40px)}
+.proof .big{font-size:clamp(56px,9vw,96px);font-weight:800;line-height:1;color:var(--gold)}
+.proof h3{font-size:clamp(22px,3vw,30px);margin-bottom:8px}
+.proof p{color:#cfd5dd}
+@media(max-width:620px){.proof{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:860px;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px}
+summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;font-size:17.5px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--gold);line-height:1;flex:none;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 22px 20px;color:var(--mut)}
+
+/* automation */
+.s.auto{background:radial-gradient(1000px 420px at 85% 0%,rgba(242,179,92,.10),transparent 70%),linear-gradient(180deg,#0d1118,#0a0d12);border-block:1px solid rgba(242,179,92,.14)}
+.autos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.autos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.autos{grid-template-columns:1fr;gap:10px}.autos .card{padding:16px 18px}.autos .card b{margin:6px 0 4px}}
+.autos .card{padding:22px}
+.autos .card b{display:block;font-size:18px;margin:10px 0 6px}
+.autos .card>span:last-child{color:var(--mut);font-size:15.5px;line-height:1.65;display:block}
+.guard{margin-top:18px;border:1px solid rgba(61,220,132,.28);background:rgba(61,220,132,.06);border-radius:18px;padding:20px 22px}
+.guard b{display:block;font-size:18px;color:var(--green);margin-bottom:4px}
+.guard p{color:var(--mut);font-size:15.5px}
+/* video */
+.vid{max-width:340px;width:100%;margin-inline:auto}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:22px;border:1px solid rgba(242,179,92,.25);background:#000;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+/* real office */
+.real{display:grid;gap:16px}
+.shot{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(242,179,92,.25);background:#05070a;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.shot img{width:100%;height:auto}
+.shot .tag{position:absolute;top:14px;right:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);padding:5px 12px;border-radius:999px;font-size:13.5px;font-weight:700}
+.shot .tag i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.realcap{color:var(--dim);font-size:13.5px;text-align:center}
+@media(max-width:560px){.shot .tag{top:8px;right:8px;font-size:12px;padding:3px 10px}.shot .tag .tx{display:none}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:6px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--gold)}
+.stat span{color:var(--mut);font-size:14.5px}
+/* deliverables */
+.deliver{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.deliver{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.deliver{grid-template-columns:1fr}}
+.deliver .card{padding:22px}
+.deliver .card b{display:block;font-size:18px;margin-bottom:6px}
+.deliver .card span{color:var(--mut);font-size:15.5px;line-height:1.65;display:block}
+/* requirements */
+.req{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+@media(max-width:900px){.req{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.req{grid-template-columns:1fr}}
+.req div{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:16px;padding:18px}
+.req b{display:block;font-size:16.5px;margin-bottom:4px}
+.req span{color:var(--mut);font-size:15px;line-height:1.6;display:block}
+/* final */
+.final{text-align:center;padding:clamp(70px,10vw,120px) 0;background:radial-gradient(700px 360px at 50% 0%,rgba(242,179,92,.14),transparent 70%)}
+.final h2{font-size:clamp(30px,5vw,54px)}
+.final p{color:var(--mut);font-size:19px;margin:14px auto 30px;max-width:640px}
+footer{border-top:1px solid var(--line);padding:28px 0 90px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.float{position:fixed;bottom:16px;left:16px;right:16px;z-index:40;display:none}
+.float .btn{width:100%}
+@media(max-width:760px){.float{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<style>
-.progress{position:fixed;top:0;inset-inline:0;height:3px;background:var(--sun);transform:scaleX(0);transform-origin:100% 50%;z-index:40}
-@keyframes grow{to{transform:scaleX(1)}}
-@supports (animation-timeline:scroll()){.progress{animation:grow linear both;animation-timeline:scroll(root)}}
-.bar{position:sticky;top:0;z-index:30;background:rgba(5,9,13,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
-.bar b{font-family:var(--display);font-weight:900;font-size:18px}
-.bar nav{display:none;gap:26px;font-size:15px;font-weight:600} .bar nav a{text-decoration:none;color:var(--mute)}
-.bar .go{font-size:14px;font-weight:800;text-decoration:none;color:var(--coal);background:var(--sun);border-radius:999px;padding:5px 18px}
-@media (min-width:820px){.bar nav{display:flex}}
-</style>
-<div class="progress" aria-hidden="true"></div>
-<header class="bar"><div class="wrap"><b>شنطة البرومبت</b>
-  <nav aria-label="أقسام الصفحة"><a href="#inside">من الداخل</a><a href="#journeys">الرحلات</a><a href="#get">ما يصلك</a><a href="#faq">أسئلة</a><a href="#claude">كلاود+</a></nav>
-  <a class="go" href="#order">السعر</a></div></header>
-
-<style>
-.hero{position:relative;overflow:hidden;padding:0;background:var(--night);border-block:12px solid #000}
-.hero-img{position:absolute;inset:0 0 auto 0;height:min(100vw,680px);background:url(hero.jpg) 50% 0/cover no-repeat;transform-origin:50% 0;animation:push 28s ease-out both}
-.hero-img::after{content:"";position:absolute;inset:0 0 -2px 0;background:linear-gradient(to bottom,rgba(5,9,13,.42) 0%,rgba(5,9,13,0) 26%,rgba(5,9,13,.12) 55%,var(--night) 96%)}
-.hero-in{position:relative;z-index:1;padding:min(74vw,440px) 0 40px;display:flex;flex-direction:column;gap:14px;animation:rise .9s ease-out both}
-.eyebrow{font-weight:800;font-size:15px;color:var(--sun)}
-.hero h1{font-size:clamp(60px,17.5vw,150px);line-height:1.1;text-shadow:0 2px 34px rgba(0,0,0,.5)}
-.lead{max-width:26em;font-size:clamp(18px,4.7vw,23px);line-height:1.8}
-.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:10px}
-.ghost{font-weight:800;text-underline-offset:7px}
-.credits{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:20px;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px;color:var(--mute)}
-.credits b{font-family:var(--display);font-weight:900;font-size:21px;color:var(--ink);margin-inline-end:6px;font-variant-numeric:tabular-nums}
-@media (min-width:820px){
-  .hero-img{background-image:url(hero-wide.jpg);background-size:cover;background-position:0 62%}
-  .hero-in{padding:230px 0 56px} .hero-in>*{max-width:540px}
-  .hero h1{font-size:112px}
-}
-@keyframes push{from{transform:scale(1)}to{transform:scale(1.1)}}
-@keyframes rise{from{opacity:.35;transform:translateY(16px)}to{opacity:1;transform:none}}
-</style>
-<section class="hero" aria-label="شنطة البرومبت">
-  <div class="hero-img" role="img" aria-label="شنطة جلدية مفتوحة يخرج منها ضوء دافئ وترتفع منها بطاقات برومبت"></div>
-  <div class="hero-in wrap">
-    <p class="eyebrow">خمس رحلات عملية بالذكاء الاصطناعي</p>
-    <h1>شنطة البرومبت</h1>
-    <p class="lead">اختر مسارك وابنِ بيدك: عرض خدمة مسعَّرًا، أو منتجًا رقميًا، أو حملة تقيسها، أو مساعدًا تجريبيًا. من أول برومبت إلى عرض جاهز للسوق.</p>
-    <div class="cta-row"><a class="btn" href="#order">الحقيبة كاملة: ١٩٩ ر.س</a><a class="ghost" href="#inside">شاهد ما بداخلها</a><a class="ghost" href="#gift">هدية مجانية: ٥ برومبتات</a></div>
-    <ul class="credits"><li><b>٥</b>رحلات</li><li><b>٨٩</b>خطوة موجّهة</li><li><b>٣٠٠</b>برومبت</li></ul>
-  </div>
-</section>
-
-<style>
-.duo{padding:56px 0 64px;background:var(--night)}
-.duo h2{font-size:clamp(26px,6vw,38px)}
-.duo .cards{margin-top:22px;display:grid;gap:16px}
-.pcard{display:grid;grid-template-columns:104px 1fr;gap:18px;align-items:center;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--deep)}
-.pcard img{width:104px;height:140px;object-fit:cover;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.5)}
-.pcard .tag{display:inline-block;font-weight:800;font-size:13px;line-height:1.9;color:var(--coal);background:var(--sun);border-radius:6px;padding:0 10px}
-.pcard .tag.new{background:var(--sea);color:#fff}
-.pcard h3{margin-top:8px;font-family:var(--display);font-weight:900;font-size:21px;line-height:1.4}
-.pcard .what{margin-top:4px;color:var(--mute);font-size:15px;line-height:1.75}
-.pcard .pp{margin-top:8px;font-family:var(--display);font-weight:900;font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}
-.pcard .pp small{font-size:15px;font-weight:700;color:var(--mute);margin-inline-start:6px}
-.pcard .acts{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
-.pcard .btn{min-height:44px;padding:0 22px;font-size:15.5px;text-align:center;line-height:1.5}
-.pcard .btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--sun);box-shadow:none;padding:6px 14px}
-@media (max-width:480px){.pcard{grid-template-columns:80px 1fr;gap:14px;padding:16px}.pcard img{width:80px;height:108px}.pcard .btn{padding:6px 14px}}
-@media (min-width:820px){.duo .cards{grid-template-columns:1fr 1fr;gap:22px}.pcard{grid-template-columns:128px 1fr;padding:22px}.pcard img{width:128px;height:172px}}
-</style>
-<section class="duo" id="gift" aria-labelledby="gift-h" style="padding-bottom:0"><div class="wrap">
-  <article class="pcard">
-    <img src="cover-gift.jpg" width="128" height="181" alt="غلاف الهدية المجانية: أول خدمة لك">
-    <div>
-      <span class="tag">هدية مجانية</span>
-      <h3 id="gift-h">أول خدمة لك: ٥ برومبتات</h3>
-      <p class="what">ملف PDF من رحلة العمل الحر: تختار خدمة، تتأكد من الطلب عليها، تحوّلها إلى باقات، تحسب سعرك، وتكتب نبذتك. تكفي نسخة ChatGPT المجانية.</p>
-      <div class="acts"><a class="btn" href="gift-first-service.pdf" download="أول خدمة لك.pdf">نزّل الهدية</a><a class="btn alt" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%C2%AB%D8%A3%D9%88%D9%84%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%84%D9%83%3A%20%D9%A5%20%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%D8%A7%D8%AA%C2%BB.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">أرسل لي الهدية بالواتساب</a><a class="ghost" href="gift-first-service.pdf">افتحها هنا</a></div>
-    </div>
-  </article>
-</div></section>
-<section class="duo" id="products" aria-labelledby="duo-h"><div class="wrap">
-  <h2 id="duo-h">منتجاتنا</h2>
-  <div class="cards">
-    <article class="pcard">
-      <img src="cover-0.jpg" width="128" height="172" alt="غلاف شنطة البرومبت">
-      <div>
-        <span class="tag">الشنطة كاملة</span>
-        <h3>شنطة البرومبت</h3>
-        <p class="what">خمس رحلات عملية: ٨٩ خطوة موجّهة و٣٠٠ برومبت، من أول برومبت إلى عرض جاهز للسوق.</p>
-        <p class="pp">١٩٩<small>ر.س</small></p>
-        <div class="acts"><a class="btn" href="#order">اطلبها</a><a class="ghost" href="#inside">شاهد ما بداخلها</a></div>
-      </div>
-    </article>
-    <article class="pcard">
-      <img src="cover-claude.jpg" width="128" height="172" alt="غلاف كلاود+ رحلة المساعد الإداري">
-      <div>
-        <span class="tag new">جديد · منتج مستقل</span>
-        <h3>كلاود+ : رحلة المساعد الإداري</h3>
-        <p class="what">تبني لمكتب صغير مساعدًا على Claude للبريد والملخصات والملفات والمستحقات، ثم تعرضه عليه خدمةً.</p>
-        <p class="pp">٩٩<small>ر.س</small></p>
-        <div class="acts"><a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">اطلبه عبر واتساب</a><a class="ghost" href="#claude">التفاصيل</a></div>
-      </div>
-    </article>
-  </div>
-</div></section>
-
-
-<style>
-.inside .still{flex:none;width:min(72vw,320px);min-width:0;margin:0;scroll-snap-align:center}
-.inside .still img{border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.55);background:#fff}
-.still figcaption{margin-top:12px;font-size:14.5px;line-height:1.7;color:var(--mute)}
-.still figcaption b{display:block;font-size:16px;font-weight:800;color:var(--ink)}
-.inside .reel{margin-top:26px}
-.moves{margin-top:34px;display:grid;gap:12px;counter-reset:m}
-.moves li{display:grid;grid-template-columns:46px 1fr;gap:4px 14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--deep);counter-increment:m;color:var(--mute)}
-.moves li::before{content:counter(m,arabic-indic);grid-row:span 2;width:46px;height:46px;border-radius:999px;background:var(--sun);color:var(--coal);font-family:var(--display);font-weight:900;font-size:22px;line-height:46px;text-align:center}
-.moves b{font-family:var(--display);font-weight:900;font-size:21px;line-height:1.4;color:var(--ink)}
-@media (min-width:820px){.moves{grid-template-columns:repeat(3,1fr);gap:16px}}
-</style>
-<section class="inside" id="inside">
-  <div class="wrap rv"><h2>كل خطوة في صفحتين: نفّذ، ثم تحقّق</h2><p class="sub">صفحات حقيقية من كتاب رحلة العمل الحر. قلّبها بإصبعك.</p></div>
-  <div class="reel" id="reel-pages" tabindex="0" aria-label="صفحات من داخل الكتاب">
-    <figure class="still"><img src="page-do.jpg" width="861" height="1218" loading="lazy" alt="نفّذ: صفحة من كتاب رحلة العمل الحر">
-      <figcaption><b>نفّذ</b>ماذا تفعل، وما تنسخه، وأين تلصقه.</figcaption></figure>
-    <figure class="still"><img src="page-check.jpg" width="861" height="1218" loading="lazy" alt="تحقّق: صفحة من كتاب رحلة العمل الحر">
-      <figcaption><b>تحقّق</b>ماذا سيظهر لك، ومثال، وثلاثة اختبارات.</figcaption></figure>
-    <figure class="still"><img src="page-map.jpg" width="861" height="1218" loading="lazy" alt="خريطة الرحلة: صفحة من كتاب رحلة العمل الحر">
-      <figcaption><b>خريطة الرحلة</b>المحطات كلها حتى خط النهاية.</figcaption></figure>
-    <figure class="still"><img src="page-station.jpg" width="861" height="1218" loading="lazy" alt="بطاقة المحطة: صفحة من كتاب رحلة العمل الحر">
-      <figcaption><b>بطاقة المحطة</b>ما يصير بين يديك، وشرط العبور.</figcaption></figure>
-    <figure class="still"><img src="page-board.jpg" width="861" height="1218" loading="lazy" alt="لوحة تقدّمي: صفحة من كتاب رحلة العمل الحر">
-      <figcaption><b>لوحة تقدّمي</b>كل الخطوات في صفحة، تعلّم ما أنهيته.</figcaption></figure>
-    <figure class="still"><img src="page-zero.jpg" width="861" height="1218" loading="lazy" alt="المحطة صفر: صفحة من كتاب رحلة العمل الحر">
-      <figcaption><b>المحطة صفر</b>للمبتدئ: أين تكتب وأين ترسل.</figcaption></figure>
-    <figure class="still"><img src="page-price.jpg" width="861" height="1218" loading="lazy" alt="ورقة التسعير: صفحة من كتاب رحلة العمل الحر">
-      <figcaption><b>ورقة التسعير</b>أربعة أرقام لا تختلط، وثماني خانات.</figcaption></figure>
-  </div>
-  <div class="nav" data-for="reel-pages"><button type="button" data-step="-1" aria-label="الصفحة السابقة">→</button><button type="button" data-step="1" aria-label="الصفحة التالية">←</button></div>
-  <div class="wrap rv" style="margin-top:44px"><h2>مثال مكتمل في كل مسار</h2><p class="sub">أمثلة تدريبية مكتملة من داخل الكتب، ومعها ملفاتها. اضغط أي صفحة لتكبيرها.</p></div>
-  <div class="reel" id="reel-ex" tabindex="0" aria-label="مثال تدريبي مكتمل من كل مسار">
-    <figure class="still"><a href="ex-2.jpg" target="_blank" rel="noopener" aria-label="كبّر: عرض سعر سارة"><img src="ex-2.jpg" width="861" height="1218" loading="lazy" alt="مثال تدريبي مكتمل: عرض سعر سارة"></a>
-      <figcaption><b>عرض سعر سارة</b>العمل الحر: عرض مكتوب بالعدد والسعر والمدة.</figcaption></figure>
-    <figure class="still"><a href="ex-1.jpg" target="_blank" rel="noopener" aria-label="كبّر: سكربت ريم"><img src="ex-1.jpg" width="861" height="1218" loading="lazy" alt="مثال تدريبي مكتمل: سكربت ريم"></a>
-      <figcaption><b>سكربت ريم</b>المحتوى: من عنوان إلى سكربت جاهز للتصوير.</figcaption></figure>
-    <figure class="still"><a href="ex-3.jpg" target="_blank" rel="noopener" aria-label="كبّر: قالب ماجد"><img src="ex-3.jpg" width="861" height="1218" loading="lazy" alt="مثال تدريبي مكتمل: قالب ماجد"></a>
-      <figcaption><b>قالب ماجد</b>المنتج الرقمي: قالب جداول يعمل، بنسخة تدريبية ونسخة نظيفة.</figcaption></figure>
-    <figure class="still"><a href="ex-4.jpg" target="_blank" rel="noopener" aria-label="كبّر: حملة فهد"><img src="ex-4.jpg" width="861" height="1218" loading="lazy" alt="مثال تدريبي مكتمل: حملة فهد"></a>
-      <figcaption><b>حملة فهد</b>التسويق: قمع الحملة ونقطة التعادل وقرار مكتوب.</figcaption></figure>
-    <figure class="still"><a href="ex-5.jpg" target="_blank" rel="noopener" aria-label="كبّر: اختبار مساعد سلمان"><img src="ex-5.jpg" width="861" height="1218" loading="lazy" alt="مثال تدريبي مكتمل: اختبار مساعد سلمان"></a>
-      <figcaption><b>اختبار مساعد سلمان</b>الأتمتة: سجل اختبار فيه حالة فشلت ثم أُصلحت.</figcaption></figure>
-  </div>
-  <div class="nav" data-for="reel-ex"><button type="button" data-step="-1" aria-label="المثال السابق">→</button><button type="button" data-step="1" aria-label="المثال التالي">←</button></div>
+<header class="top">
   <div class="wrap">
-    <ol class="moves rv">
-      <li><b>انسخ</b>الشاشة جاهزة في الكتاب.</li>
-      <li><b>الصق</b>في مساعدك، وبدّل ما بين القوسين.</li>
-      <li><b>اختبر</b>ثلاث علامات تقول لك هل الناتج صحيح.</li>
-    </ol>
+    <a class="brand" href="#"><span class="logo">م</span>مكتبك الافتراضي</a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#how">كيف يشتغل</a>
+      <a href="#auto">الأتمتة</a>
+      <a href="#proof">مكتب حقيقي</a>
+      <a href="#team">فريقك</a>
+      <a href="#deliver">وش تستلم</a>
+      <a href="#limits">بصراحة</a>
+      <a href="#price">السعر</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn-gold" href="https://wa.me/966575338888?text=%D9%85%D9%83%D8%AA%D8%A8">اطلب معاينة مجانية</a>
   </div>
-</section>
+</header>
 
-<style>
-.journeys{background:var(--deep);border-block:1px solid var(--line)}
-.journeys .reel{margin-top:26px}
-.jcard{position:relative;flex:none;width:min(84vw,380px);min-width:0;aspect-ratio:5/8.4;border-radius:18px;overflow:hidden;background-size:cover;background-position:50% 0;scroll-snap-align:center;display:flex;align-items:flex-end;border-block:10px solid #000}
-.jcard::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,9,13,.97) 0%,rgba(5,9,13,.92) 56%,rgba(5,9,13,0) 74%)}
-.count{position:absolute;z-index:1;top:12px;inset-inline-start:14px;font-family:var(--display);font-weight:900;font-size:14px;color:var(--ink);background:rgba(0,0,0,.55);border-radius:6px;padding:0 10px;font-variant-numeric:tabular-nums}
-.pick{position:absolute;z-index:1;top:12px;inset-inline-end:14px;font-weight:800;font-size:13px;color:var(--coal);background:var(--sun);border-radius:6px;padding:0 10px}
-.jtxt{position:relative;z-index:1;padding:12px 20px 14px;display:grid;gap:8px}
-.jtxt h3{font-size:clamp(22px,5.8vw,27px)}
-.finish{padding-inline-start:12px;border-inline-start:3px solid var(--sun);font-weight:600;font-size:15px;line-height:1.7}
-.goal{font-size:13.5px;line-height:1.7;color:var(--mute)} .goal span{font-weight:800;color:var(--ink)}
-.finish span{display:block;font-size:13px;font-weight:800;color:var(--sun)}
-.meta{font-size:13.5px;color:var(--mute)}
-.pickone{justify-self:start;display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:2px;font-weight:800;font-size:14.5px;line-height:1.5;text-align:center;text-decoration:none;color:var(--coal);background:var(--sun);border-radius:999px;padding:0 18px}
-</style>
-<section class="journeys" id="journeys">
-  <div class="wrap rv"><h2>خمس رحلات. اختر واحدة</h2><p class="sub">لكل رحلة قائمة بما ستنجزه بيدك، وخطة تنفيذ من ثلاثين يومًا. موعد أول بيع أو عميل يحدده السوق.</p></div>
-  <div class="reel" id="reel-j" tabindex="0" aria-label="الرحلات الخمس">
-    <article class="jcard" style="background-image:url(scene-1.jpg)" role="img" aria-label="جوال داخل حلقة إضاءة على حامل">
-      <span class="count">٠١ / ٠٥</span>
-      <div class="jtxt">
-        <h3>صناعة المحتوى والسوشيال ميديا</h3>
-        <p class="finish"><span>ما ستنجزه بالتطبيق</span>مجال وجمهور محددان ونبذة منشورة · خطة نشر لثلاثين يومًا وعشر قطع منشورة · عرض خدمة محتوى مسعَّر وجاهز للإرسال</p>
-        <p class="goal"><span>الهدف التجاري بعد التطبيق:</span> حساب ينشر بانتظام، وأول عميل يدفع لك مقابل المحتوى</p>
-        <p class="meta">١٦ خطوة في ٧ محطات، وخطة ثلاثين يومًا</p>
-        <a class="pickone" href="#order" data-pick="j1">هذه الرحلة وحدها: ٤٩ ر.س</a>
-      </div>
-    </article>
-    <article class="jcard" style="background-image:url(scene-2.jpg)" role="img" aria-label="حاسب محمول مفتوح على مكتب وبجانبه كوب ودفتر">
-      <span class="count">٠٢ / ٠٥</span><span class="pick">ابدأ بها إن احترت</span>
-      <div class="jtxt">
-        <h3>العمل الحر وبيع الخدمات</h3>
-        <p class="finish"><span>ما ستنجزه بالتطبيق</span>خدمة واحدة مسعَّرة في ثلاث باقات · ملف منشور ونموذجا عمل · عرض سعر مخصص جاهز للإرسال</p>
-        <p class="goal"><span>الهدف التجاري بعد التطبيق:</span> أول مشروع مسلَّم ومدفوع، ومعه تقييم مكتوب</p>
-        <p class="meta">٢٠ خطوة في ٧ محطات، وخطة ثلاثين يومًا</p>
-        <a class="pickone" href="#order" data-pick="j2">هذه الرحلة وحدها: ٤٩ ر.س</a>
-      </div>
-    </article>
-    <article class="jcard" style="background-image:url(scene-3.jpg)" role="img" aria-label="كيس تسوق وصناديق شحن وجهاز لوحي يعرض متجرًا">
-      <span class="count">٠٣ / ٠٥</span>
-      <div class="jtxt">
-        <h3>التجارة الإلكترونية والمنتجات الرقمية</h3>
-        <p class="finish"><span>ما ستنجزه بالتطبيق</span>قالب رقمي مبني ومعه دليل استخدام · اختبار طلب بأرقامه · صفحة منتج منشورة وخطة إطلاق</p>
-        <p class="goal"><span>الهدف التجاري بعد التطبيق:</span> منتج رقمي منشور للبيع، وأول ثلاثة مشترين وتقييم مكتوب</p>
-        <p class="meta">١٧ خطوة في ٧ محطات، وخطة ثلاثين يومًا</p>
-        <a class="pickone" href="#order" data-pick="j3">هذه الرحلة وحدها: ٤٩ ر.س</a>
-      </div>
-    </article>
-    <article class="jcard" style="background-image:url(scene-4.jpg)" role="img" aria-label="مكبّر صوت تخرج منه حلقات مضيئة">
-      <span class="count">٠٤ / ٠٥</span>
-      <div class="jtxt">
-        <h3>التسويق والإعلانات والمبيعات</h3>
-        <p class="finish"><span>ما ستنجزه بالتطبيق</span>عرض وجملة تعريف وثلاث زوايا بيع · صفحة بيع منشورة · حملة صغيرة أو خطة نشر، ولوحة أرقام تقرأ بها النتيجة</p>
-        <p class="goal"><span>الهدف التجاري بعد التطبيق:</span> أول صفقة مغلقة من قناة تعرف تكلفتها</p>
-        <p class="meta">١٨ خطوة في ٦ محطات، وخطة ثلاثين يومًا</p>
-        <a class="pickone" href="#order" data-pick="j4">هذه الرحلة وحدها: ٤٩ ر.س</a>
-      </div>
-    </article>
-    <article class="jcard" style="background-image:url(scene-5.jpg)" role="img" aria-label="روبوت صغير على صدره قائمة مهام">
-      <span class="count">٠٥ / ٠٥</span>
-      <div class="jtxt">
-        <h3>الأتمتة والوكلاء وبناء المشاريع</h3>
-        <p class="finish"><span>ما ستنجزه بالتطبيق</span>مساعد تجريبي يعمل ونجح في أربعين اختبارًا · عرض تجريبي ومقترح مسعَّر · اتفاق خدمة وخريطة بيانات جاهزان للتوقيع</p>
-        <p class="goal"><span>الهدف التجاري بعد التطبيق:</span> أول عميل يدفع إعدادًا واشتراكًا شهريًا لحل بنيته له</p>
-        <p class="meta">١٨ خطوة في ٦ محطات، وخطة ثلاثين يومًا</p>
-        <a class="pickone" href="#order" data-pick="j5">هذه الرحلة وحدها: ٤٩ ر.س</a>
-      </div>
-    </article>
-  </div>
-  <div class="nav" data-for="reel-j"><button type="button" data-step="-1" aria-label="الرحلة السابقة">→</button><button type="button" data-step="1" aria-label="الرحلة التالية">←</button></div>
-</section>
-
-<style>
-.zero .wrap{display:grid;gap:30px;align-items:center}
-.zero ul{margin-top:20px;display:grid;gap:12px}
-.zero li{position:relative;padding-inline-start:30px}
-.zero li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:16px;height:9px;border-inline-start:3px solid var(--sea);border-bottom:3px solid var(--sea);transform:rotate(-45deg)}
-.zero img{border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.55);width:min(100%,360px);margin-inline:auto;background:#fff}
-@media (min-width:820px){.zero .wrap{grid-template-columns:1.2fr 1fr}}
-</style>
-<section class="zero" id="zero"><div class="wrap">
-  <div class="rv">
-    <h2>أول مرة مع الذكاء الاصطناعي؟ نبدأ معك من فتح التطبيق</h2>
-    <ul>
-      <li>بلا كود، بلا برمجة، بلا خبرة سابقة.</li>
-      <li>تمشيها بالنسخة المجانية من ChatGPT أو Claude أو Gemini.</li>
-      <li>رسم يريك أين تكتب وأين ترسل، وصفحة لكل موقف تعلق فيه.</li>
-    </ul>
-  </div>
-  <img class="rv" src="page-zero.jpg" width="861" height="1218" loading="lazy" alt="صفحة المحطة صفر: رسم لشاشة المحادثة بخمسة عناصر مرقّمة">
-</div></section>
-
-<style>
-.get{background:var(--deep);border-block:1px solid var(--line);overflow:hidden}
-.fan{margin-top:30px;display:flex;justify-content:center;padding:18px 0 26px}
-.fan img{flex:none;width:30%;max-width:190px;margin-inline:-7%;border-radius:7px;box-shadow:0 14px 34px rgba(0,0,0,.65);transform:rotate(var(--r)) translateY(var(--y));position:relative;z-index:var(--z)}
-.fan img:nth-child(1){--r:9deg;--y:20px;--z:1} .fan img:nth-child(2){--r:5.5deg;--y:7px;--z:2} .fan img:nth-child(3){--r:2deg;--y:0px;--z:3}
-.fan img:nth-child(4){--r:-2deg;--y:0px;--z:3} .fan img:nth-child(5){--r:-5.5deg;--y:7px;--z:2} .fan img:nth-child(6){--r:-9deg;--y:20px;--z:1}
-.tiles{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tiles li{padding:16px 16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--night);font-size:15px;line-height:1.7;color:var(--mute)}
-.tiles b{display:block;font-family:var(--display);font-weight:900;font-size:36px;line-height:1.25;color:var(--sun);font-variant-numeric:tabular-nums}
-.tiles strong{display:block;font-weight:800;font-size:16.5px;color:var(--ink)}
-.sum{margin-top:16px;font-size:15.5px;line-height:1.8;color:var(--mute)}
-@media (min-width:820px){.tiles{grid-template-columns:repeat(4,1fr)}}
-</style>
-<section class="get" id="get"><div class="wrap">
-  <h2 class="rv">ما يصلك</h2>
-  <div class="fan rv"><img src="cover-0.jpg" width="481" height="679" loading="lazy" alt="غلاف دليل البداية"><img src="cover-1.jpg" width="481" height="679" loading="lazy" alt="غلاف الجزء ١"><img src="cover-2.jpg" width="481" height="679" loading="lazy" alt="غلاف الجزء ٢"><img src="cover-3.jpg" width="481" height="679" loading="lazy" alt="غلاف الجزء ٣"><img src="cover-4.jpg" width="481" height="679" loading="lazy" alt="غلاف الجزء ٤"><img src="cover-5.jpg" width="481" height="679" loading="lazy" alt="غلاف الجزء ٥"></div>
-  <ul class="tiles rv">
-    <li><b>٦</b><strong>كتب PDF</strong>دليل البداية، وكتاب لكل رحلة من الخمس. ٥٦٧ صفحة، و٣٠٠ برومبت.</li>
-    <li><b>٥</b><strong>ملفات نسخ ولصق</strong>ملف نصي مع كل كتاب رحلة، تنسخ منه على الجوال.</li>
-    <li><b>٨</b><strong>ملفات جداول</strong>قوالب كل رحلة بمعادلاتها، «دفتر الكافيه» بنسختين، وملف المتابعة. تُفتح في Excel و Google Sheets.</li>
-    <li><b>٧</b><strong>أمثلة ومرافق</strong>مثال مكتمل لكل رحلة، عرض سعر جاهز PDF، وملف «ابدأ هنا».</li>
-  </ul>
-  <p class="sum rv"><b style="color:var(--ink)">الحقيبة كاملة:</b> ستة وعشرون ملفًا تصلك مرة واحدة. <b style="color:var(--ink)">الرحلة الواحدة:</b> كتابها، وملف النسخ واللصق، وقوالبها، ومثالها المكتمل. دليل البداية وملف المتابعة مع الحقيبة الكاملة.</p>
-</div></section>
-
-<style>
-.honest ul{margin-top:24px;display:grid;gap:0;border-top:1px solid var(--line)}
-.honest li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--mute)}
-.honest li b{display:block;font-family:var(--display);font-weight:900;font-size:20px;line-height:1.6;color:var(--ink)}
-@media (min-width:820px){.honest ul{grid-template-columns:repeat(3,1fr);gap:0 40px;border-top:0} .honest li{border-top:1px solid var(--line)}}
-</style>
-<section class="honest" id="honest"><div class="wrap rv">
-  <h2>بصراحة، قبل أن تدفع</h2>
-  <ul>
-    <li><b>لا نعدك بدخل.</b>نعدك بطريق واضح. الربح يتبع عرضك وسوقك واستمرارك.</li>
-    <li><b>تحتاج وقتًا.</b>ساعة إلى ساعتين كل يوم لمدة شهر.</li>
-    <li><b>لا تناسبك</b>إن كنت تبحث عن دخل بلا عمل، أو ملف تقرؤه ولا تنفّذه.</li>
-  </ul>
-</div></section>
-
-<style>
-.order{position:relative;overflow:hidden;border-block:12px solid #000;background:#000}
-.order::before{content:"";position:absolute;inset:0;background:url(hero-wide.jpg) 20% 60%/cover no-repeat;opacity:.5}
-.order::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(5,9,13,.86),rgba(5,9,13,.45) 45%,rgba(5,9,13,.9))}
-.order .wrap{position:relative;z-index:1;display:grid;justify-items:center}
-.ticket{position:relative;width:min(100%,440px);background:var(--paper);color:var(--coal);border-radius:20px;padding:26px 24px 26px;display:grid;gap:6px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-.ticket .k{font-weight:800;font-size:14px;color:#8A5A12}
-.ticket h2{font-size:28px;color:var(--coal)}
-.price{font-family:var(--display);font-weight:900;font-size:clamp(64px,19vw,92px);line-height:1.05;font-variant-numeric:tabular-nums}
-.price small{font-size:.24em;font-weight:800;margin-inline-start:10px}
-.perf{position:relative;height:0;margin:16px -24px;border-top:2px dashed rgba(23,17,10,.28)}
-.perf::before,.perf::after{content:"";position:absolute;top:-15px;width:28px;height:28px;border-radius:999px;background:#0A0E12}
-.perf::before{inset-inline-start:-14px} .perf::after{inset-inline-end:-14px}
-.ticks{display:grid;gap:8px;font-weight:600}
-.ticks li{position:relative;padding-inline-start:28px}
-.ticks li::before{content:"";position:absolute;inset-inline-start:2px;top:.6em;width:14px;height:8px;border-inline-start:3px solid #8A5A12;border-bottom:3px solid #8A5A12;transform:rotate(-45deg)}
-.ticket .btn{margin-top:16px;width:100%;background:var(--coal);color:var(--paper);box-shadow:none}
-.one{margin-top:8px;text-align:center;font-size:14.5px;line-height:1.75;color:#5B5346}
-.num{text-align:center;font-size:14px;font-weight:700;color:#5B5346}
-.opts{display:grid;gap:8px;margin-top:8px}
-.opt{position:relative;display:flex;align-items:center;gap:12px;min-height:52px;box-sizing:border-box;padding:9px 14px;border:2px solid rgba(23,17,10,.16);border-radius:14px;font-weight:800;line-height:1.5;cursor:pointer;transition:background .15s ease,border-color .15s ease}
-.opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.opt .dot{flex:none;width:20px;height:20px;box-sizing:border-box;border-radius:999px;border:2px solid #8A5A12;display:grid;place-items:center}
-.opt .dot::after{content:"";width:10px;height:10px;border-radius:999px;background:transparent}
-.opt input:checked+.dot::after{background:#8A5A12}
-.opt:has(input:checked){border-color:var(--coal);background:#FFF9EC}
-.opt:has(input:focus-visible){outline:3px solid #8A5A12;outline-offset:2px}
-.opt .nm{flex:1;min-width:0} .opt .nm small{display:block;font-weight:600;font-size:13px;color:#5B5346}
-.opt .pr{flex:none;font-family:var(--display);font-weight:900;font-size:21px;font-variant-numeric:tabular-nums}
-.opt.best{padding-block:12px} .opt.best .pr{font-size:26px}
-.grp{display:flex;justify-content:space-between;margin-top:8px;font-weight:800;font-size:14px;color:#8A5A12}
-.five{margin-top:8px;font-size:14px;line-height:1.7;font-weight:600;color:#5B5346}
-.sel{font-weight:600;color:#5B5346} .sel b{font-weight:800;color:var(--coal)}
-</style>
-
-<style>
-.solo-t .has{margin-top:10px;display:grid;gap:8px;font-size:15.5px;line-height:1.6;color:#3A3226}
-.solo-t .has li{position:relative;padding-inline-start:22px}
-.solo-t .has li::before{content:"";position:absolute;inset-inline-start:2px;top:.6em;width:8px;height:8px;border-radius:999px;background:#8A5A12}
-.solo-t .more{justify-self:center;margin-top:4px;font-weight:800;color:var(--coal);text-underline-offset:6px}
-@media (min-width:900px){.order .wrap{grid-template-columns:repeat(2,minmax(0,440px));justify-content:center;align-items:start;gap:28px}}
-@media (max-width:899px){.order .wrap{gap:28px}}
-</style>
-<section class="order" id="order"><div class="wrap">
-  <div class="ticket rv">
-    <p class="k">سعر الإطلاق</p>
-    <h2>اختر طلبك</h2>
-    <div class="opts" role="radiogroup" aria-label="اختر طلبك">
-      <label class="opt best"><input type="radio" name="o" value="all" checked data-name="الحقيبة كاملة" data-price="١٩٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20199%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span>
-        <span class="nm">الحقيبة كاملة<small>الدليل والرحلات الخمس وقوالبها وأمثلتها</small></span><span class="pr">١٩٩</span></label>
-      <p class="grp"><span>أو رحلة واحدة</span><span>٤٩ ر.س للرحلة</span></p>
-      <label class="opt"><input type="radio" name="o" value="j1" data-name="رحلة صناعة المحتوى والسوشيال ميديا" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">صناعة المحتوى والسوشيال ميديا</span><span class="pr">٤٩</span></label>
-      <label class="opt"><input type="radio" name="o" value="j2" data-name="رحلة العمل الحر وبيع الخدمات" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%20%D9%88%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">العمل الحر وبيع الخدمات</span><span class="pr">٤٩</span></label>
-      <label class="opt"><input type="radio" name="o" value="j3" data-name="رحلة التجارة الإلكترونية والمنتجات الرقمية" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">التجارة الإلكترونية والمنتجات الرقمية</span><span class="pr">٤٩</span></label>
-      <label class="opt"><input type="radio" name="o" value="j4" data-name="رحلة التسويق والإعلانات والمبيعات" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">التسويق والإعلانات والمبيعات</span><span class="pr">٤٩</span></label>
-      <label class="opt"><input type="radio" name="o" value="j5" data-name="رحلة الأتمتة والوكلاء وبناء المشاريع" data-price="٤٩" data-href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%C2%AB%D8%A7%D9%84%D8%A3%D8%AA%D9%85%D8%AA%D8%A9%20%D9%88%D8%A7%D9%84%D9%88%D9%83%D9%84%D8%A7%D8%A1%20%D9%88%D8%A8%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9%C2%BB%20%D9%85%D9%86%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%2049%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20"><span class="dot"></span><span class="nm">الأتمتة والوكلاء وبناء المشاريع</span><span class="pr">٤٩</span></label>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker"><i></i>امتلك فريق شركة كبيرة… حتى لو تدير مشروعك لحالك</span>
+    <h1>موظفينك الجدد…<br><span class="gold">ولا واحد فيهم بشر</span></h1>
+    <p class="lead">نبني لك مكتب افتراضي بفريق ذكاء اصطناعي مصمّم على نشاطك أنت: مدير ينظّم الشغل، وسكرتير يرتّب مهامك، وموظفين للشغل المتكرر، ومراجع جودة يفحص كل شي قبل ما يوصلك. ومعه أتمتة كاملة تشتغل ٢٤ ساعة: الواتساب، والدفع، والفواتير، والمحاسبة، والضرايب، والتسويق والإعلانات. <b style="color:var(--ink)">الشغل عليهم، والقرار عندك.</b></p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="https://wa.me/966575338888?text=%D9%85%D9%83%D8%AA%D8%A8">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        أرسل «مكتب» على الواتساب
+      </a>
+      <a class="btn btn-ghost" href="#how">شوف كيف يشتغل</a>
     </div>
-    <p class="five">الرحلات الخمس منفردة بـ٢٤٥ ر.س، والحقيبة كاملة بـ١٩٩ ومعها الدليل.</p>
-    <div class="perf" aria-hidden="true"></div>
-    <p class="sel">طلبك: <b id="pn">الحقيبة كاملة</b></p>
-    <p class="price" id="pv">١٩٩<small>ر.س</small></p>
-    <p class="sel">المنتج ملفات رقمية، وما فيه استرجاع بعد التسليم. وإذا وصلك ملف خربان أو ما انفتح، نرسله لك من جديد.</p>
-    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D9%86%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20199%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">اطلب عبر واتساب</a>
-    <p class="one">١) تضغط الزر فيفتح واتساب برسالة جاهزة فيها طلبك. ٢) تصلك طريقة الدفع في المحادثة. ٣) بعد تأكيد الدفع تصلك الملفات في المحادثة نفسها.</p>
-    <p class="num">واتساب الطلبات: <span dir="ltr">+966 57 533 8888</span></p>
-  </div>
-  <div class="ticket solo-t rv" id="order-claude">
-    <p class="k">منتج مستقل عن الشنطة</p>
-    <h2>كلاود+ : رحلة المساعد الإداري</h2>
-    <ul class="has">
-      <li>كتاب PDF من ١٦٩ صفحة وعشرة فصول</li>
-      <li>٤٤ برومبتًا وقالبًا، ومعها ملف للنسخ واللصق</li>
-      <li>٥٦ مثالًا مكتوبًا، منها ١٤ مثالًا مكتملًا</li>
-      <li>٧ جداول تفتحها في Google Sheets أو Excel</li>
-    </ul>
-    <div class="perf" aria-hidden="true"></div>
-    <p class="sel">طلبك: <b>كلاود+</b></p>
-    <p class="price">٩٩<small>ر.س</small></p>
-    <p class="sel">المنتج ملفات رقمية، وما فيه استرجاع بعد التسليم. وإذا وصلك ملف خربان أو ما انفتح، نرسله لك من جديد.</p>
-    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">اطلبه عبر واتساب</a>
-    <p class="one">نفس طريقة الطلب: رسالة جاهزة في واتساب، ثم طريقة الدفع، ثم الملفات في المحادثة نفسها.</p>
-    <a class="more" href="#claude">التفاصيل كاملة</a>
-  </div>
-</div></section>
+    <div class="trust">
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>معاينة مجانية قبل التعاقد</span>
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>الحساب والبيانات باسمك</span>
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>ما يطلع ريال من حسابك بدون موافقتك</span>
+    </div>
 
-<style>
-.solo{background:var(--deep);border-top:12px solid #000}
-.solo .head{display:grid;gap:26px;align-items:center}
-.solo .tag{justify-self:start;font-weight:800;font-size:14px;color:var(--coal);background:var(--sun);border-radius:6px;padding:1px 12px;margin-bottom:12px;display:inline-block}
-.solo .cover{width:min(100%,320px);margin-inline:auto;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.55)}
-.solo h3{font-size:22px;margin-top:40px}
-.solo .list{margin-top:14px;display:grid;gap:10px;color:var(--mute);max-width:46em}
-.solo .list li{position:relative;padding-inline-start:26px}
-.solo .list li::before{content:"";position:absolute;inset-inline-start:2px;top:.7em;width:8px;height:8px;border-radius:999px;background:var(--sea)}
-.solo .list b{color:var(--ink)}
-.solo table{margin-top:14px;width:100%;max-width:640px;border-collapse:collapse;font-size:15px;line-height:1.7}
-.solo td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--mute)}
-.solo td:first-child{color:var(--ink);font-weight:600;padding-inline-end:14px;width:46%}
-.solo .ask{margin-top:28px;display:grid;gap:12px;justify-items:start}
-.solo .fine{margin-top:18px;font-size:13.5px;color:var(--mute);max-width:46em}
-@media (min-width:820px){.solo .head{grid-template-columns:1.4fr 1fr}}
-</style>
-<section class="solo" id="claude" aria-labelledby="claude-h"><div class="wrap">
-  <div class="head rv">
+    <div class="scene" role="img" aria-label="مشهد توضيحي لمكتب افتراضي لعيادة أسنان، فيه موظفين في الاجتماع وعلى المكاتب وفي ركن القهوة">
+      <img src="office.jpg" srcset="office-1200.jpg 1200w, office.jpg 2152w" sizes="(max-width:1180px) 100vw, 1180px" width="2152" height="1200" alt="" fetchpriority="high">
+      <div class="pin" style="left:50%;top:17%"><span class="av" style="background:#2ec4ac">ف</span><span class="av" style="background:#c98bff;margin-inline-start:-14px;box-shadow:0 0 0 2px #0c1016">س</span><span><b>فيصل وسارة</b><small>المدير والسكرتيرة · <em style="color:var(--blue)">اجتماع الصبح</em><i class="dot" style="background:var(--blue)"></i></small></span></div>
+      <div class="pin hide-sm" style="left:49.9%;top:49%"><span class="av" style="background:#8fb8ff">ر</span><span><b>ريان</b><small>التذكير · <em style="color:var(--green)">يشتغل</em><i class="dot" style="background:var(--green)"></i></small><span class="task">يجهّز تذكيرات مواعيد بكرة</span></span></div>
+      <div class="pin" style="left:62.3%;top:61%"><span class="av" style="background:#ff7a59">ج</span><span><b>جود</b><small>الاستقبال · <em style="color:var(--green)">تشتغل</em><i class="dot" style="background:var(--green)"></i></small><span class="task">تجهّز رد على استفسار عن تبييض الأسنان</span></span></div>
+      <div class="pin hide-sm" style="left:83.8%;top:40%"><span class="av" style="background:#f2b84b">م</span><span><b>ماجد</b><small>التحصيل · <em style="color:var(--gold)">قهوة</em></small></span></div>
+      <div class="scene-cap"><span>مثال: مكتب عيادة أسنان</span><span>مشهد توضيحي · الشخصيات مولّدة بالذكاء الاصطناعي</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="s alt">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">ليش مكتب افتراضي؟</span><h2>وقتك رايح في شغل يقدر يجهّزه غيرك</h2></div>
+    <div class="grid3">
+      <div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>نفس الأسئلة كل يوم</h3><p>السعر؟ متى؟ وين؟ وأنت تكتب الرد من الصفر كل مرة.</p></div>
+      <div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>عملاء ينسون وينتسون</h3><p>مواعيد بدون تذكير، وعملاء استفسروا وما أحد تابعهم، فتروح فرص كانت قريبة.</p></div>
+      <div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>ما تدري وش صار اليوم</h3><p>التقارير والمتابعة متأخرة دايم، لأن ما فيه أحد فاضي يجمعها لك.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="watch">
+  <div class="wrap split">
     <div>
-      <p class="tag">منتج مستقل، ليس جزءًا من شنطة البرومبت</p>
-      <h2 id="claude-h">كلاود+ : رحلة المساعد الإداري</h2>
-      <p class="sub">رحلة مكتوبة تبني فيها لمكتب صغير مساعدًا على Claude يساعده في البريد والملخصات والملفات والمستحقات والاجتماعات، ثم تعرضه عليه خدمةً. المساعد يكتب ويقترح، والموظف هو من يرسل وينفّذ.</p>
+      <div class="sh" style="margin-bottom:0"><span class="eyebrow">الفكرة في ٣٠ ثانية</span><h2>بالليل تسلّم الشغل…<br><span class="gold">والصبح يكون جاهز لقرارك</span></h2><p>تكتب مهامك وتسلّمها للفريق. كل موظف ياخذ دوره: بحث، كتابة، إنتاج، ومراجعة جودة قبل ما يوصلك شي. وتصحى على شغل جاهز، وقرارات تنتظر ضغطة منك.</p></div>
+      <ul class="ticks">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>مبني على يوم عمل حقيقي في مكتب شغّال.</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>مراجع الجودة يرجّع أي شغل فيه خطأ، قبل ما تشوفه.</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>ما يبدأ أي شغل لعميل بدون اتفاق مكتوب.</li>
+      </ul>
     </div>
-    <img class="cover" src="cover-claude.jpg" width="720" height="1021" loading="lazy" alt="يدان تكتبان على حاسوب محمول">
+    <div class="vid">
+      <video controls playsinline preload="none" poster="office-ad-poster.jpg" width="720" height="1280" aria-label="فيديو تعريفي بمكتبك الافتراضي، ٣٠ ثانية">
+        <source src="office-ad.mp4" type="video/mp4">
+      </video>
+      <p class="note">الشخصيات مولّدة بالذكاء الاصطناعي، والمشاهد عليها «مثال» أو «من شغل المكتب الحقيقي»</p>
+    </div>
   </div>
+</section>
 
-  <div class="rv">
-    <h3>ما يصلك</h3>
-    <ul class="tiles">
-      <li><b>١٦٩</b><strong>صفحة PDF</strong>كتاب واحد من عشرة فصول.</li>
-      <li><b>٤٤</b><strong>برومبتًا وقالبًا</strong>داخل الكتاب، ومعها ملف نصي للنسخ واللصق.</li>
-      <li><b>٥٦</b><strong>مثالًا مكتوبًا</strong>تريك شكل الناتج، منها ١٤ مثالًا مكتملًا.</li>
-      <li><b>٧</b><strong>جداول CSV</strong>تفتحها في Google Sheets أو Excel.</li>
-    </ul>
-    <p class="fine">الجداول: قائمة ٢٠ نشاطًا تتواصل معها، وجرد الوقت، وورقة تجهيز العميل، ومتابعة المستحقات، وحاسبة التسعير، وقائمة التسليم، والتقرير الشهري.</p>
+<section class="s alt" id="how">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">كيف يشتغل</span><h2>طلب واحد منك، وفريق كامل يتحرك</h2><p>كل شغلة تمشي بنفس الطريق، وكل خطوة تنحفظ في سجل تقدر ترجع له.</p></div>
+    <div class="flow">
+      <div class="step"><b>تكتب طلبك</b><span>أو توصل رسالة عميل، بكلامك العادي.</span></div>
+      <div class="step"><b>السكرتير يرتّبه</b><span>يحوّله لطلب واضح، ويسألك سؤال واحد إذا ناقص شي.</span></div>
+      <div class="step"><b>المدير يوزّعه</b><span>يختار الموظف المناسب ويعطيه أمر واضح.</span></div>
+      <div class="step"><b>الموظف يجهّزه</b><span>رد، تذكير، عرض سعر، تقرير، من ملفات نشاطك بس.</span></div>
+      <div class="step"><b>المدقق يراجعه</b><span>المعلومة والأسلوب والصلاحيات، قبل ما يوصلك.</span></div>
+      <div class="step you"><b>أنت تقرر</b><span>توافق أو تعدّل بضغطة، والفريق يكمّل.</span></div>
+    </div>
   </div>
+</section>
 
-  <div class="rv">
-    <h3>بنهاية الرحلة، إن طبّقتها، يكون عندك</h3>
-    <ul class="list">
-      <li>قائمة أنشطة محتملة ورسالة تواصل ومتابعتان.</li>
-      <li>أسئلة جلسة تشخيص وتقرير تكتبه لصاحب المكتب.</li>
-      <li>نسخة تجريبية من المساعد على حسابك أنت.</li>
-      <li>طريقة تحسب بها سعر خدمتك بأرقام العميل نفسه.</li>
-      <li>مقترح واتفاق خدمة شهرية تكتبهما بنفسك.</li>
-      <li>حزمة تسليم تركّبها في حساب العميل.</li>
-    </ul>
+<section class="s">
+  <div class="wrap split">
+    <div>
+      <div class="sh" style="margin-bottom:0"><span class="eyebrow">الشغل عليهم، والقرار عندك</span><h2>كل شي يحتاج موافقتك يوصلك في بطاقة وحدة</h2><p>تشوف مين يشتغل ووش يسوي، ووش خلص اليوم. وأي شي برا القواعد اللي اعتمدتها (خصم، سعر جديد، مبلغ يطلع من حسابك) ينتظرك.</p></div>
+      <ul class="ticks">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>موجز الصبح وتقرير الليل بمواعيد تحددها أنت.</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>لوحة حية: مين في اجتماع، ومين يشتغل، ووش ينتظر قرارك.</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>الفريق يتعلم من أخطائه: أي خطأ يتكرر يطلع له تعديل مقترح، وما يتطبق إلا بموافقتك.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="panel" aria-label="مثال توضيحي للوحة المكتب">
+        <div class="panel-h"><b>الفريق الحين</b><span>عيادة · مثال</span></div>
+        <div class="mem" style="--ring:var(--green)"><span class="av" style="background:#ff7a59">ج</span><div class="who"><b>جود<small>الاستقبال</small></b><span>تجهّز رد على استفسار عن تبييض الأسنان</span></div><span class="badge b-work">تشتغل</span></div>
+        <div class="mem" style="--ring:var(--blue)"><span class="av" style="background:#c98bff">س</span><div class="who"><b>سارة<small>السكرتيرة</small></b><span>تعرض جدول اليوم في الاجتماع</span></div><span class="badge b-meet">في اجتماع</span></div>
+        <div class="mem" style="--ring:var(--gold)"><span class="av" style="background:#f2b84b">م</span><div class="who"><b>ماجد<small>التحصيل</small></b><span>خلّص تقرير التحصيل وراح للقهوة</span></div><span class="badge b-coffee">قهوة</span></div>
+        <div class="decide">
+          <div class="lbl">تحتاج قرارك</div>
+          <b>مريض يطلب خصم على تقويم الأسنان</b>
+          <span>جود جهّزت ردّين، وتنتظرك قبل ما ترد</span>
+          <div class="opts"><i class="on">الرد الأول: بدون خصم</i><i>الرد الثاني: خصم ١٠٪</i><i>أكلمه بنفسي</i></div>
+        </div>
+      </div>
+      <p class="note">مثال توضيحي، والأسماء والأرقام من عندنا</p>
+    </div>
   </div>
+</section>
 
-  <div class="rv">
-    <h3>لمن هي؟</h3>
-    <ul class="list">
-      <li><b>لك</b> إن كنت مبتدئًا بلا برمجة، وتريد تقديم خدمة إدارية صغيرة.</li>
-      <li><b>لك</b> إن كنت موظفًا إداريًا أو محاسبًا أو سكرتيرًا وتعرف أصحاب مكاتب صغيرة.</li>
-      <li><b>ليست لك</b> إن أردت مساعدًا يعمل وحده، أو يرسل تلقائيًا، أو يرد على العملاء في واتساب.</li>
-      <li><b>ليست لك</b> إن كنت تبحث عن مبلغ مضمون. سهولة البناء لا تعني سهولة البيع.</li>
-    </ul>
+<section class="s auto" id="auto">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">أتمتة كاملة</span><h2>كل شي يمشي لحاله: من رسالة العميل لين الفاتورة والتقرير</h2><p>نربط فريقك بأدوات شغلك عن طريق <b style="color:var(--ink)">n8n</b>، فالشغل المتكرر يتنفّذ آلياً ٢٤ ساعة، حتى والكمبيوتر مطفي. وأنت تحدد القواعد والحدود مرة وحدة.</p></div>
+    <div class="autos">
+      <div class="card"><span class="role-tag">واتساب</span><b>يرد على عملائك ٢٤ ساعة</b><span>من معلومات نشاطك المعتمدة: يجاوب، ويحجز، ويتابع اللي ما كمّل، ويحوّل لك اللي يحتاجك.</span></div>
+      <div class="card"><span class="role-tag">مواعيد</span><b>الحجز والتذكير</b><span>يحجز في تقويمك، ويذكّر العميل قبل موعده، ويعيد جدولة اللي غاب.</span></div>
+      <div class="card"><span class="role-tag">دفع</span><b>يحصّل فلوسك</b><span>يرسل رابط الدفع، ويتأكد إن المبلغ وصل، ويذكّر اللي تأخر. عن طريق بوابة دفع باسم منشأتك.</span></div>
+      <div class="card"><span class="role-tag">فواتير</span><b>فاتورة مع كل دفعة</b><span>فاتورة إلكترونية تطلع لحالها وتوصل للعميل، متوافقة مع «فاتورة» من هيئة الزكاة عن طريق برنامج محاسبة معتمد.</span></div>
+      <div class="card"><span class="role-tag">محاسبة</span><b>دفاترك محدّثة دايم</b><span>كل دفعة ومصروف يتسجّل في برنامج المحاسبة، وتقرير الأرباح والمصاريف جاهز متى ما بغيته.</span></div>
+      <div class="card"><span class="role-tag">ضرايب</span><b>الإقرار جاهز قبل موعده</b><span>يحسب ضريبة القيمة المضافة ويجهّز الإقرار، وأنت أو محاسبك تعتمده وتقدّمه.</span></div>
+      <div class="card"><span class="role-tag">تسويق</span><b>محتوى ينشر لحاله</b><span>يكتب المحتوى ويصمّمه ويجدوله، وينشره على حساباتك بالخطة اللي تعتمدها.</span></div>
+      <div class="card"><span class="role-tag">إعلانات</span><b>حملاتك تدار يومياً</b><span>يطلق إعلاناتك على سناب وتيك توك وميتا وقوقل داخل ميزانيتك، ويوقف الضعيف ويقوّي اللي يجيب عملاء.</span></div>
+      <div class="card"><span class="role-tag">تقارير</span><b>كل شي يوصلك على جوالك</b><span>موجز الصبح وتقرير الليل والموافقات توصلك على الواتساب، وترد عليها بكلمة.</span></div>
+    </div>
+    <div class="guard">
+      <b>حدودك تبقى حدودك</b>
+      <p>الأتمتة تمشي داخل القواعد اللي تعتمدها. وأي مبلغ يطلع من حسابك، أو رفع في ميزانية الإعلانات، أو تقديم إقرار، ينتظر موافقتك. وكل الحسابات (واتساب، الدفع، المحاسبة، الإعلانات) باسمك، وما نمسك كلمات مرورك.</p>
+    </div>
   </div>
+</section>
 
-  <div class="rv">
-    <h3>ماذا تحتاج؟ تكلفة الأدوات (غير ثمن هذا المنتج)</h3>
-    <table>
-      <tr><td>Claude بالخطة المجانية</td><td>صفر، واستخدامه محدود يتجدد.</td></tr>
-      <tr><td>حساب Google، ومعه Gmail و Drive</td><td>صفر.</td></tr>
-      <tr><td>Google Sheets أو Excel إن كان عندك</td><td>صفر.</td></tr>
-      <tr><td>Claude Pro</td><td>اختياري: ٢٠ دولارًا بالشهر وقد تُضاف الضريبة. يقرره العميل ويدفعه باسمه. الرحلة لا تحتاجه.</td></tr>
-      <tr><td>ربط Gmail المباشر</td><td>غير مطلوب. المصادر الرسمية متعارضة في توفره للخطة المجانية، والنسخ واللصق يكفي.</td></tr>
-    </table>
-    <p class="fine">العمر ١٨ سنة أو أكثر، وهذا شرط Claude. المعلومات من الصفحات الرسمية في ديسمبر ٢٠٢٦ وقد تتغير.</p>
+<section class="s alt" id="proof">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">ما نقول لك اشتغلنا… نوريك</span><h2>هذا مكتب حقيقي شغّال الحين</h2><p>اللي نبنيه لك مأخوذ من مكتب فيه ١٣ موظف ذكاء اصطناعي، يشتغلون كل يوم على أوامر صاحبه: يكتبون وينتجون ويراجعون ويرفعون له التقارير. اللقطات تحت من نظامه الفعلي.</p></div>
+    <div class="real">
+      <figure class="shot" style="margin:0">
+        <img src="real-office.jpg" srcset="real-office-1100.jpg 1100w, real-office.jpg 1958w" sizes="(max-width:1180px) 100vw, 1100px" width="1958" height="1017" alt="لقطة من المكتب الحي: ١٣ موظف في أماكنهم، كل واحد باسمه ودوره، وغرفة الاجتماعات والاستراحة" loading="lazy">
+        <span class="tag"><i></i>المكتب الحي<span class="tx"> · كل موظف يتحرك حسب شغله</span></span>
+      </figure>
+      <div class="stats">
+        <div class="stat"><b>١٣</b><span>موظف، لكل واحد عقد ومسؤوليات وصلاحيات</span></div>
+        <div class="stat"><b>٩٤</b><span>أمر من صاحب المكتب خلّصه الفريق وقفله برقمه</span></div>
+        <div class="stat"><b>٥</b><span>صفحات تحكم: القرارات، المكتب الحي، الكاميرات، المهام، العقود</span></div>
+        <div class="stat"><b>١٠</b><span>دقايق بين جولة شغل والثانية، لين تخلص المهام</span></div>
+      </div>
+      <figure class="shot" style="margin:0">
+        <img src="real-team-cams.jpg" width="1330" height="417" alt="غرفة التحكم: كاميرا على كل موظف باسمه ودوره" loading="lazy">
+      </figure>
+      <p class="realcap" style="margin-top:-6px"><b style="color:var(--ink)">غرفة التحكم:</b> كاميرا على كل موظف، باسمه ودوره وحالته</p>
+      <p class="realcap">لقطات من نظام المكتب الفعلي (١٢ ديسمبر ٢٠٢٦) · الشخصيات مولّدة بالذكاء الاصطناعي</p>
+    </div>
   </div>
+</section>
 
-  <div class="ask rv">
-    <p style="font-size:30px;font-weight:800;margin:0 0 12px">السعر: ٩٩ ر.س</p>
-    <p class="fine" style="margin-top:0">المنتج ملفات رقمية، وما فيه استرجاع بعد التسليم. وإذا وصلك ملف خربان أو ما انفتح، نرسله لك من جديد.</p>
-    <a class="btn" href="https://wa.me/966575338888?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B7%D9%84%D8%A8%20%C2%AB%D9%83%D9%84%D8%A7%D9%88%D8%AF%2B%3A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%C2%BB%20%D8%A8%D8%B3%D8%B9%D8%B1%2099%20%D8%B1%D9%8A%D8%A7%D9%84%D9%8B%D8%A7.%0A%D8%B9%D8%B1%D9%81%D8%AA%D9%83%20%D9%85%D9%86%3A%20">اطلبه عبر واتساب</a>
+<section class="s" id="team">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">فريقك</span><h2>خمسة أساسيين في كل مكتب، وموظفين على مقاس نشاطك</h2><p>الأسماء والأسلوب والقواعد نكتبها معك، والفريق يقرأ ملفات نشاطك نفسها: خدماتك وأسعارك وأوقاتك وطريقة كلامك.</p></div>
+    <div class="core">
+      <div class="card"><span class="role-tag">يستقبل</span><b>السكرتير</b><span>يستلم طلباتك ويرتّبها، ويصيغ لك الرد النهائي باختصار.</span></div>
+      <div class="card"><span class="role-tag">يوزّع</span><b>المدير</b><span>يوزّع الشغل ويتابعه، ويرفع لك ما يحتاج قرار.</span></div>
+      <div class="card"><span class="role-tag">يراجع</span><b>المدقق</b><span>يفحص كل ناتج قبل ما يطلع: المعلومة والأسلوب والصلاحيات.</span></div>
+      <div class="card"><span class="role-tag">يطوّر</span><b>محسّن التعليمات</b><span>يقرأ الأخطاء ويقترح تعديل، وما يطبّق شي بدون موافقتك.</span></div>
+      <div class="card"><span class="role-tag">يقيس</span><b>متتبع الأداء</b><span>لوحة أداء لكل موظف، وتنبيه إذا أحد نزل عن المعيار.</span></div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="نوع النشاط" id="tabs"></div>
+    <div class="agents" id="agents" role="tabpanel" aria-live="polite"></div>
+    <p class="note" style="text-align:right">أمثلة من دليل التأسيس. نختار الموظفين معك في المعاينة.</p>
+
+    <div class="cams" aria-label="لقطات توضيحية من مكتب عيادة">
+      <div class="cam"><img src="cam-meeting.jpg" alt="غرفة الاجتماعات في المشهد التوضيحي" loading="lazy" width="900" height="604"><span>غرفة الاجتماعات</span></div>
+      <div class="cam"><img src="cam-work.jpg" alt="منطقة العمل في المشهد التوضيحي" loading="lazy" width="900" height="604"><span>منطقة العمل</span></div>
+      <div class="cam"><img src="cam-manager.jpg" alt="مكتب المدير في المشهد التوضيحي" loading="lazy" width="900" height="604"><span>مكتب المدير</span></div>
+      <div class="cam"><img src="cam-coffee.jpg" alt="ركن القهوة في المشهد التوضيحي" loading="lazy" width="900" height="705"><span>ركن القهوة</span></div>
+    </div>
+    <p class="note">مشاهد توضيحية، والشخصيات مولّدة بالذكاء الاصطناعي</p>
   </div>
-  <p class="fine">الأمثلة داخل الكتاب نماذج توضيحية، وليست نتائج عملاء. Claude علامة لشركة Anthropic، و Gmail و Drive و Google Sheets علامات لشركة Google، وهذا المنتج غير تابع لأي منهما.</p>
-</div></section>
+</section>
 
+<section class="s alt" id="limits">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">بصراحة قبل ما تدفع</span><h2>وش يسوي لحاله، ووش ينتظرك، ووش ما يسويه أبد</h2><p>نكتب هالحدود في ملف قواعد مكتبك، والمدقق يرجّع أي شي يتعداها.</p></div>
+    <div class="tiers">
+      <div class="tier t-ok"><h3>يسويه لحاله</h3><ul><li>يرد على عملائك في الواتساب من معلومات نشاطك المعتمدة</li><li>يحجز ويذكّر ويتابع اللي ما كمّل</li><li>يرسل روابط الدفع، ويصدر الفواتير، ويسجّل المحاسبة</li><li>ينشر المحتوى ويدير الإعلانات داخل ميزانيتك</li><li>يجهّز التقارير والإقرار الضريبي</li></ul></div>
+      <div class="tier t-ask"><h3>ينتظر موافقتك</h3><ul><li>أي مبلغ يطلع من حسابك</li><li>أي خصم أو سعر برا القائمة</li><li>رفع ميزانية الإعلانات</li><li>تقديم الإقرار الضريبي</li><li>أي تعديل على تعليمات موظف</li></ul></div>
+      <div class="tier t-no"><h3>ما يسويه أبد</h3><ul><li>يطلب من عميلك رقم بطاقة أو رمز تحقق (الدفع من رابط البوابة بس)</li><li>يمسك كلمات مرورك أو يدخل حسابك البنكي</li><li>يوعد عميلك بنتيجة أو سعر من برا القائمة</li><li>يعطي رأي طبي أو قانوني نهائي</li></ul></div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>واتساب</b><p>نربط رقم منشأتك بواتساب للأعمال (API) عن طريق n8n، والرد يطلع آلياً ٢٤ ساعة. رسائل واتساب لها رسوم من Meta حسب عددها، ونحسبها لك قبل التعاقد.</p></div>
+      <div class="fact"><b>جهازك وحساباتك</b><p>الفريق يشتغل على جهازك وعلى اشتراك Claude باسمك، والأتمتة تشتغل على السحابة ٢٤ ساعة. كل الحسابات باسمك، وملفاتك وبياناتك عندك، مو عندنا.</p></div>
+    </div>
+  </div>
+</section>
 
-<style>
-.faq dl{margin-top:22px;display:grid;border-top:1px solid var(--line)}
-.faq dl div{padding:16px 0;border-bottom:1px solid var(--line)}
-.faq dt{font-weight:800;font-size:18px} .faq dd{margin-top:2px;color:var(--mute);max-width:40em}
-@media (min-width:820px){.faq dl{grid-template-columns:1fr 1fr;gap:0 48px}}
-footer{padding:26px 0 34px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.8;color:var(--mute)}
-footer b{display:block;font-family:var(--display);font-weight:900;font-size:18px;color:var(--ink)}
-.buybar{position:fixed;z-index:35;bottom:0;inset-inline:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px 12px;background:rgba(5,9,13,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
-.buybar span{font-size:14px;line-height:1.5;color:var(--mute)} .buybar span b{display:block;font-family:var(--display);font-weight:900;font-size:19px;color:var(--ink);font-variant-numeric:tabular-nums}
-.buybar>span{min-width:0}
-.buybar .btn{flex:none;white-space:nowrap;min-height:48px;padding:0 30px}
-@media (min-width:820px){.buybar{display:none}}
-</style>
-<section class="faq" id="faq"><div class="wrap rv">
-  <h2>أسئلة قبل الشراء</h2>
-  <dl>
-    <div><dt>كيف أطلب وأدفع؟</dt><dd>اختر طلبك واضغط «اطلب عبر واتساب». تفتح محادثة برسالة جاهزة، وتصلك فيها طريقة الدفع.</dd></div>
-    <div><dt>متى تصلني الملفات؟</dt><dd>بعد تأكيد الدفع، في محادثة واتساب نفسها: كتب PDF، وملفات نصية، وجداول تفتحها على الجوال أو الحاسب.</dd></div>
-    <div><dt>هل فيه استرجاع؟</dt><dd>المنتج ملفات رقمية، وما فيه استرجاع بعد التسليم. وإذا وصلك ملف خربان أو ما انفتح، نرسله لك من جديد.</dd></div>
-    <div><dt>هل أحتاج خبرة سابقة؟</dt><dd>لا. المحطة صفر تبدأ معك من تحميل التطبيق وأول رسالة ترسلها.</dd></div>
-    <div><dt>هل أحتاج اشتراكًا مدفوعًا؟</dt><dd>لا. تطبيق الخطوات يمشي بالنسخة المجانية من المساعد. أما الربط التجاري، مثل متجر أو بوابة دفع أو إعلان مدفوع أو ربط مساعد برقم واتساب، فقد يحتاج أدوات واشتراكات خارجية تختارها أنت.</dd></div>
-    <div><dt>هل تعمل على الجوال؟</dt><dd>نعم. الكتب PDF، ومع كل كتاب ملف نصي تنسخ منه مباشرة.</dd></div>
-    <div><dt>أي رحلة أختار؟</dt><dd>إن احترت فابدأ برحلة العمل الحر: بلا جمهور ولا منتج ولا رأس مال.</dd></div>
-    <div><dt>هل تضمنون لي دخلًا؟</dt><dd>لا. الذي تنجزه بيدك إن مشيت الخطوات مكتوب في أول كل رحلة. موعد أول بيع أو عميل يحدده السوق واستمرارك.</dd></div>
-    <div><dt>هل أستخدمها في عملي؟</dt><dd>نعم، في أعمالك الشخصية والتجارية. لا تجوز إعادة بيعها أو توزيعها.</dd></div>
-  </dl>
-</div></section>
+<section class="s" id="deliver">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">وش تستلم</span><h2>شركة صغيرة كاملة على جهازك، باسمك</h2><p>مو برنامج جاهز تعبّيه، فريق نصمّمه على شغلك أنت ونسلّمه لك شغّال.</p></div>
+    <div class="deliver">
+      <div class="card"><b>فريق بأدوار وعقود</b><span>مدير وسكرتير ومراجع جودة، وموظفين للشغل المتكرر في نشاطك. لكل واحد اسم ومسؤوليات وصلاحيات مكتوبة.</span></div>
+      <div class="card"><b>أتمتة مربوطة بأدواتك</b><span>واتساب، ودفع، وفواتير، ومحاسبة، وضرايب، وتسويق وإعلانات، على n8n وتشتغل ٢٤ ساعة.</span></div>
+      <div class="card"><b>يوم عمل مجدول</b><span>خطة الصبح، وتنفيذ، ومراجعة، وتقرير آخر اليوم، بمواعيد تحددها أنت.</span></div>
+      <div class="card"><b>مكتب مرئي وصفحة قرارات</b><span>تشوف فريقك وهو يشتغل وتكلّمه، وكل شي يحتاجك يوصلك في بطاقة بتوصية المدير.</span></div>
+      <div class="card"><b>ملفات شركتك</b><span>خدماتك وأسعارك وأسلوبك وخطوطك الحمراء. الفريق يقراها قبل أي شغل، وما يطلع عنها.</span></div>
+      <div class="card"><b>دليل تشغيل بالعربي</b><span>كيف تعطي الأوامر، وتراجع، وتضيف موظف، بكلام بسيط بدون برمجة.</span></div>
+    </div>
+    <h3 style="margin:34px 0 0;font-size:21px">وش تحتاج عندك</h3>
+    <div class="req">
+      <div><b>كمبيوتر</b><span>ويندوز ١٠ أو ١١، أو ماك بنظام ١٤ وأحدث.</span></div>
+      <div><b>ذاكرة ومساحة</b><span>٨ جيجا ذاكرة (١٦ أفضل)، و٢٥ جيجا مساحة فاضية.</span></div>
+      <div><b>إنترنت ثابت</b><span>الفريق يشتغل لما الجهاز شغّال، والأتمتة تشتغل على السحابة ٢٤ ساعة.</span></div>
+      <div><b>حساباتك باسمك</b><span>Claude (من ٢٠ دولار بالشهر)، وواتساب للأعمال، وبوابة الدفع، وبرنامج المحاسبة. نجهّزها معك.</span></div>
+    </div>
+  </div>
+</section>
 
+<section class="s alt" id="start">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">كيف نبدأ</span><h2>من أول رسالة لين يشتغل مكتبك</h2></div>
+    <div class="proc">
+      <div class="pr"><span class="n">١</span><div><b>معاينة مجانية<span class="free">مجاناً</span></b><p>ترسل «مكتب» ونوع نشاطك. جلسة ٣٠ دقيقة عن بُعد، وورقة «فريقك المقترح» فيها أسماء الموظفين ومهامهم وصلاحياتهم، ونموذج مهمة وحدة من شغلك أنت.</p></div></div>
+      <div class="pr"><span class="n">٢</span><div><b>العرض والاتفاق</b><p>نرسل لك عرض مكتوب فيه فريقك والأتمتة والسعر ومدة التسليم وطريقة الدفع، ونعبّي معك طلباتك: خدماتك وأسعارك وأسلوبك والقنوات اللي تستخدمها وخطوطك الحمراء.</p></div></div>
+      <div class="pr"><span class="n">٣</span><div><b>نأسس المكتب على جهازك عن بُعد</b><p>الفريق وملفات نشاطك وقواعده، على حسابك وباسمك، وما نمسك كلمات مرورك.</p></div></div>
+      <div class="pr"><span class="n">٤</span><div><b>أسبوع ضبط وتجربة</b><p>الفريق يشتغل على حالات حقيقية من نشاطك بالمسودات، ونعدّل معك لين يمشي مثل ما تبي.</p></div></div>
+      <div class="pr"><span class="n">٥</span><div><b>التسليم والمتابعة</b><p>نسلّمك المكتب شغّال مع دليل التشغيل، ونكمّل معك نطوّره كل شهر إذا تبي.</p></div></div>
+    </div>
+  </div>
+</section>
 
+<section class="s" id="price">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">السعر</span><h2>تأسيس مرة وحدة، ومتابعة شهرية</h2></div>
+    <div class="prices">
+      <div class="price main">
+        <span class="lbl">التأسيس (مرة وحدة) · يبدأ من</span>
+        <div class="amt">٥٬٠٠٠<small>ريال</small></div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>معاينة مجانية قبل أي دفع</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>فريق على مقاس نشاطك: مدير وسكرتير ومراجع جودة وموظفين لشغلك</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>تأسيس أتمتة الواتساب والدفع والفواتير والمحاسبة والضرايب والتسويق والإعلانات، داخل السعر</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>مكتب مرئي، ويوم عمل مجدول، ودليل تشغيل بالعربي</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>أسبوع ضبط وتجربة قبل التسليم</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>الحساب والبيانات باسمك، وما نمسك كلمات مرورك</li>
+        </ul>
+        <a class="btn btn-gold" href="https://wa.me/966575338888?text=%D9%85%D9%83%D8%AA%D8%A8">ابدأ بالمعاينة المجانية</a>
+      </div>
+      <div class="price">
+        <span class="lbl">المتابعة والتطوير · تبدأ من</span>
+        <div class="amt">١٬٠٠٠<small>ريال / شهر</small></div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>نراجع سجل الفريق ونصلح أخطاءه</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>نضبطه مع كل تحديث من Claude</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>تحسين أو مهمة جديدة كل شهر</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>تقرير شهري بالأرقام</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>اختيارية، ولو وقفتها مكتبك يكمّل شغله عندك</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://wa.me/966575338888?text=%D9%85%D9%83%D8%AA%D8%A8">اسأل عن المتابعة</a>
+      </div>
+    </div>
+    <p class="pnote">تأسيس الأتمتة داخل سعر التأسيس، أما اشتراكات أدواتها فمو داخلة: اشتراك Claude، وn8n، ورسائل واتساب من Meta، ورسوم بوابة الدفع، وبرنامج المحاسبة، وميزانية الإعلانات. تكون باسمك وتدفعها لمزوّدها مباشرة، ونحسبها لك بالريال قبل ما تدفع شي. وكل ما كبر مكتبك (موظفين أكثر، فروع، ربط أنظمتك) يكبر العرض معه، وطريقة الدفع ومدة التسليم نحددها في العرض بعد ما نتواصل.</p>
+  </div>
+</section>
 
+<section class="s alt" id="faq">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">أسئلة متكررة</span><h2>اللي يسألونه قبل ما يبدون</h2></div>
+    <div class="faq">
+      <details><summary>أحتاج خبرة تقنية أو برمجة؟</summary><p>لا. نحن نأسس المكتب عن بُعد، وأنت تكلمه بكلامك العادي، وتعتمد من البطاقات.</p></details>
+      <details><summary>وش أحتاج عندي؟</summary><p>كمبيوتر ويندوز ١٠ أو ١١ أو ماك بنظام ١٤ وأحدث، بذاكرة ٨ جيجا على الأقل، وإنترنت ثابت، واشتراك Claude باسمك. والجهاز يكون شغّال وقت الدوام، لأن الفريق يشتغل عليه.</p></details>
+      <details><summary>يرد على عملائي لحاله؟</summary><p>إيه. نربط رقم منشأتك بواتساب للأعمال عن طريق n8n، ويرد ٢٤ ساعة من معلومات نشاطك المعتمدة، ويحجز ويذكّر، ويحوّل لك أي شي برا القواعد. ورسائل واتساب لها رسوم من Meta حسب عددها.</p></details>
+      <details><summary>يتعامل مع فلوسي؟</summary><p>يرسل روابط الدفع، ويتأكد إن المبلغ وصل، ويصدر الفاتورة، ويسجّلها في المحاسبة. لكن ما يطلع ريال من حسابك إلا بموافقتك، وما نمسك كلمات مرورك.</p></details>
+      <details><summary>وش n8n؟</summary><p>منصة أتمتة تربط أدواتك ببعض (واتساب، الدفع، المحاسبة، الإعلانات)، وتشغّل الخطوات لحالها على السحابة ٢٤ ساعة. نبنيها ونديرها لك، وما تحتاج تتعامل معها.</p></details>
+      <details><summary>وين تكون بياناتي؟</summary><p>على جهازك وحسابك، وما نمسك كلمات مرورك. وما ندخل في المكتب بيانات حساسة مثل الهويات أو الملفات الطبية أو الحسابات البنكية.</p></details>
+      <details><summary>مين يملك المكتب؟</summary><p>أنت. الفريق والملفات اللي نبنيها لك ملكك، وعلى جهازك وحسابك.</p></details>
+      <details><summary>متى أدفع، ومتى أستلم؟</summary><p>بعد ما نتواصل ونسوي لك المعاينة، نرسل لك عرض مكتوب فيه السعر وطريقة الدفع ومدة التسليم حسب حجم شغلك. وما تدفع شي قبل ما توافق على العرض.</p></details>
+      <details><summary>وش الفرق عن ChatGPT أو إني أستخدم Claude بنفسي؟</summary><p>الشات ينتظر سؤالك ويبدأ من الصفر كل مرة. المكتب فريق بأدوار وخطة يوم وتقارير، مبني على نشاطك، ويشتغل حتى لو ما سألت. واللي تدفع عليه تصميم الفريق على شغلك، والوقت اللي توفره، والتطوير كل شهر.</p></details>
+      <details><summary>يشتغل بدون تدخلي؟</summary><p>الأتمتة تمشي لحالها ٢٤ ساعة، والقرارات المهمة ترجع لك على الواتساب. تحتاج دقايق كل يوم تراجع وتوافق.</p></details>
+      <details><summary>يغنيني عن الموظفين؟</summary><p>يشيل عنك الشغل المتكرر ويأخر حاجتك للتوظيف، لكن ما يبدل شخص شغله ميداني أو يحتاج حضور.</p></details>
+      <details><summary>كم يوفر علي؟</summary><p>نحسبها معك في المعاينة من ساعات شغلك المتكرر، وما نعطيك رقم قبل ما نشوف شغلك.</p></details>
+      <details><summary>لو وقفت اشتراك Claude؟</summary><p>الفريق يوقف شغله، وملفاته وتقاريره تبقى عندك، ويرجع يشتغل أول ما تجدد.</p></details>
+      <details><summary>أقدر أتابعه من الجوال؟</summary><p>إيه. الموافقات والتقارير توصلك على الواتساب وترد عليها من جوالك، ولوحة المكتب الكاملة على الكمبيوتر.</p></details>
+      <details><summary>يناسب نشاطي؟</summary><p>عندنا أمثلة جاهزة لوكالات التسويق وصنّاع المحتوى والمتاجر والعقار والعيادات والمطاعم والمحاماة والتدريب والمقاولات، والمعاينة المجانية تحدد قبل ما تدفع.</p></details>
+    </div>
+  </div>
+</section>
 
-<footer><div class="wrap"><b>شنطة البرومبت</b>خمس رحلات عملية بالذكاء الاصطناعي، من أول برومبت إلى عرض جاهز للسوق. الأمثلة داخل الكتب والملفات أمثلة تدريبية بشخصيات وأرقام توضيحية. ChatGPT و Claude و Gemini علامات لأصحابها، والحقيبة غير تابعة لأي منها. للطلب والاستفسار واتساب: <span dir="ltr">+966 57 533 8888</span></div></footer>
+<section class="final">
+  <div class="wrap">
+    <h2>شوف مكتبك قبل ما تدفع</h2>
+    <p>أرسل «مكتب» ونوع نشاطك على الواتساب، ونوريك كيف بيشتغل فريقك على شغلك أنت.</p>
+    <a class="btn btn-gold" href="https://wa.me/966575338888?text=%D9%85%D9%83%D8%AA%D8%A8">أرسل «مكتب» على الواتساب</a>
+  </div>
+</section>
+</main>
 
-<div class="buybar"><span>الحقيبة كاملة<b>١٩٩ ر.س</b></span><a class="btn" href="#order">اطلب</a></div>
+<footer>
+  <div class="wrap">
+    <span>مكتبك الافتراضي · واتساب ‎+966 57 533 8888</span>
+    <span>الشخصيات مولّدة بالذكاء الاصطناعي · اللقطات من نظام المكتب الفعلي · المشاهد التوضيحية عليها «مثال»</span>
+  </div>
+</footer>
+
+<div class="float"><a class="btn btn-gold" href="https://wa.me/966575338888?text=%D9%85%D9%83%D8%AA%D8%A8">اطلب معاينة مجانية</a></div>
 
 <script>
-(() => {
-  const wa = document.querySelector('.ticket a.btn'), pv = document.getElementById('pv'), pn = document.getElementById('pn');
-  const upd = () => { const c = document.querySelector('input[name="o"]:checked'); if (!c || !wa) return;
-    wa.href = c.dataset.href; pv.firstChild.nodeValue = c.dataset.price; pn.textContent = c.dataset.name; };
-  document.querySelectorAll('input[name="o"]').forEach(o => o.addEventListener('change', upd));
-  document.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => { const o = document.querySelector('input[name="o"][value="' + a.dataset.pick + '"]'); if (o) { o.checked = true; upd(); } }));
-  upd();
+(function(){
+  var T=[
+    ['عيادة',[['جود','الاستقبال والحجز',['ترد على استفسارات المرضى من البيانات المعتمدة','تقترح أقرب ٣ مواعيد فاضية','ترتّب طلبات التعديل والإلغاء'],'إرسال أي رد، تثبيت أو إلغاء موعد'],['ريان','التذكير ومتابعة الغياب',['يجهّز تذكير لكل موعد بكرة','يجهّز رسالة إعادة حجز لكل مريض ما حضر'],'إرسال أي رسالة'],['سلمى','آراء المرضى',['تجهّز رسالة طلب تقييم بعد الزيارة','تلخّص الشكاوى والملاحظات أسبوعياً'],'أي رد علني على تقييم']]],
+    ['عقار',[['نايف','الرد على المهتمين',['يرد من ملف العروض المعتمد','يسأل عن الميزانية والحي والنوع','يصنّف العميل: جاد، متابعة، غير مناسب'],'إرسال الرد، تحديد معاينة'],['لين','العروض والإعلانات',['ترتّب كل عقار جديد في ملف العروض','تكتب إعلان قصير لكل منصة','تطابق طلبات العملاء مع العروض'],'نشر أي إعلان، ذكر أي سعر'],['فهد','المتابعة والمعاينات',['يتابع العملاء اللي ما ردوا','يجهّز تذكير المعاينات','يسجّل نتيجة كل معاينة'],'إرسال أي رسالة']]],
+    ['متجر',[['رهف','خدمة العملاء والطلبات',['ترد على أسئلة المنتجات والطلبات','ترد بحالة الطلب','ترفع طلبات الاسترجاع'],'إرسال الرد، أي استرجاع أو خصم'],['زياد','متابعة الشحن',['يراجع الطلبات المتأخرة','يجهّز رسالة تحديث لكل عميل متأخر'],'إرسال أي رسالة'],['غلا','وصف المنتجات والعروض',['تكتب وصف كل منتج جديد','تجهّز منشورات العروض'],'النشر']]],
+    ['مطعم',[['نوف','الطلبات والحجوزات',['ترد على أسئلة المنيو والحجز','ترتّب الحجوزات'],'تثبيت أي حجز، أي خصم'],['بندر','التقييمات',['يجهّز رد على كل تقييم','يلخّص الملاحظات المتكررة أسبوعياً'],'نشر أي رد'],['شهد','العروض والمحتوى',['تجهّز منشور العرض اليومي'],'النشر']]],
+    ['محاماة',[['عبدالله','استقبال الموكلين',['يجمع الوقائع الأساسية من رسالة الموكل','يصنّف نوع القضية','يقترح موعد استشارة'],'إرسال أي رد، ذكر أي أتعاب'],['مها','الجلسات والمهل',['تحدّث جدول القضايا','تنبّه قبل كل جلسة أو مهلة بـ٣ أيام ويوم'],'أي تعديل على موعد رسمي'],['خلود','مسودات المراسلات',['تكتب مسودات أولية من قوالب المكتب','تعلّم كل مسودة «للمراجعة»'],'أي إرسال، أي صياغة نهائية']]],
+    ['وكالة تسويق',[['ياسر','خطة المحتوى',['يجهّز خطة أسبوعية لكل عميل','يقترح أفكار من الترند المناسب'],'اعتماد الخطة'],['دانيا','كتابة المحتوى',['تكتب المنشورات والسكربتات حسب الخطة'],'النشر'],['عمر','تقارير الأداء',['يجمع أرقام المنصات','يكتب تقرير أسبوعي برقم مهم وتوصية'],'إرسال التقرير للعميل']]],
+    ['تدريب',[['أروى','التسجيل والاستفسارات',['ترد على أسئلة البرامج والأسعار','ترتّب طلبات التسجيل'],'إرسال الرد، أي خصم'],['حمد','متابعة المتدربين',['يذكّر بالمواعيد','يتابع المتأخرين في التسليم'],'إرسال أي رسالة'],['ليان','المواد والمحتوى',['تجهّز ملخصات الدروس والتمارين','تكتب منشورات البرامج'],'النشر']]],
+    ['مقاولات',[['سامي','متابعة المشاريع',['يحدّث حالة كل مشروع ومرحلته','ينبّه على التأخير والمواد الناقصة'],'أي تواصل مع مقاول أو عميل'],['هيفاء','التقارير اليومية',['تحوّل ملاحظات وصور الموقع لتقرير يومي مرتب'],'إرسال التقرير للعميل'],['تركي','تواصل العملاء',['يرد على أسئلة العملاء من لوحة الحالة','يجهّز عرض سعر مبدئي من جدول الأسعار'],'أي سعر أو التزام بموعد']]]
+  ];
+  T[5][0]='تسويق ومحتوى';
+  T=[5,2,1,3,0,4,6,7].map(function(i){return T[i]});
+  var tabs=document.getElementById('tabs'),box=document.getElementById('agents');
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function show(i){
+    [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});
+    box.innerHTML=T[i][1].map(function(a){return '<div class="agent"><div class="ah"><span class="av">'+esc(a[0][0])+'</span><div><b>'+esc(a[0])+'</b><small>'+esc(a[1])+'</small></div></div><ul>'+a[2].map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul><div class="ask">ينتظر موافقتك: '+esc(a[3])+'</div></div>'}).join('');
+  }
+  T.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=t[0];b.onclick=function(){show(i)};tabs.appendChild(b)});
+  show(0);
 })();
-/* sticky bar: shows the bag price, and hides while the product cards, the order cards or the separate product are on screen.
-   One exception: in the order card, while the WhatsApp button is still below the screen, it shows the chosen item and jumps to that button. */
-(() => { const bar = document.querySelector('.buybar'), ticket = document.querySelector('#order .ticket'), wa = ticket && ticket.querySelector('a.btn');
-  if (!bar || !wa) return;
-  const label = bar.querySelector('span'), price = label.querySelector('b'), go = bar.querySelector('a.btn');
-  const bag = [label.firstChild.nodeValue, price.textContent, go.textContent];
-  const els = ['products', 'order', 'claude'].map(id => document.getElementById(id)).filter(Boolean);
-  let finishing = false;
-  const onScreen = el => { const r = el.getBoundingClientRect(); return r.top < innerHeight * .75 && r.bottom > 0; };
-  const paint = () => {
-    const c = document.querySelector('input[name="o"]:checked');
-    finishing = !!c && onScreen(ticket) && wa.getBoundingClientRect().bottom > innerHeight - 90;
-    const t = finishing ? [c.dataset.name, c.dataset.price + ' ' + bag[1].slice(-3), 'أكمل طلبك'] : bag;
-    label.firstChild.nodeValue = t[0]; price.textContent = t[1]; go.textContent = t[2];
-    bar.style.display = !finishing && els.some(onScreen) ? 'none' : ''; };
-  go.addEventListener('click', ev => { if (!finishing) return; ev.preventDefault(); wa.scrollIntoView({block: 'center'}); });
-  addEventListener('scroll', paint, {passive: true}); addEventListener('resize', paint);
-  document.querySelectorAll('input[name="o"]').forEach(o => o.addEventListener('change', paint));
-  paint(); })();
-document.querySelectorAll('.nav[data-for]').forEach(nav => {
-  const reel = document.getElementById(nav.dataset.for); if (!reel) return;
-  const items = [...reel.children];
-  const current = () => { const c = reel.getBoundingClientRect(), mid = c.left + c.width / 2; let best = 0, d = Infinity;
-    items.forEach((el, i) => { const r = el.getBoundingClientRect(), x = Math.abs(r.left + r.width / 2 - mid); if (x < d) { d = x; best = i; } }); return best; };
-  const go = step => { const i = Math.max(0, Math.min(items.length - 1, current() + step)); items[i].scrollIntoView({behavior: 'smooth', inline: 'center', block: 'nearest'}); };
-  nav.querySelectorAll('button').forEach(b => b.addEventListener('click', () => go(+b.dataset.step)));
-  reel.addEventListener('keydown', ev => { if (ev.key === 'ArrowLeft') { ev.preventDefault(); go(1); } if (ev.key === 'ArrowRight') { ev.preventDefault(); go(-1); } });
-});
 </script>
 </body>
 </html>
