@@ -7,8 +7,16 @@
 <meta name="description" content="نبني لك مكتب افتراضي بفريق ذكاء اصطناعي مصمّم على نشاطك، مع أتمتة كاملة: واتساب، دفع، فواتير، محاسبة، ضرايب، وتسويق وإعلانات. وأنت تعتمد. معاينة مجانية قبل التعاقد.">
 <meta property="og:title" content="موظفينك الجدد… ولا واحد فيهم بشر">
 <meta property="og:description" content="الشغل عليهم، والقرار عندك. معاينة مجانية قبل التعاقد.">
-<meta property="og:image" content="og.jpg">
+<meta property="og:image" content="https://promptbag.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://promptbag.github.io/">
+<meta property="og:site_name" content="مكتبك الافتراضي">
+<meta property="og:locale" content="ar_SA">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://promptbag.github.io/og.jpg">
+<link rel="canonical" href="https://promptbag.github.io/">
 <meta name="theme-color" content="#0a0d12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -661,6 +669,28 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   }
   T.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=t[0];b.onclick=function(){show(i)};tabs.appendChild(b)});
   show(0);
+})();
+</script>
+<script>
+/* رابط المسوّق: ?m=الرمز. أول مسوّق يجيب الزائر يبقى له ٩٠ يوم، ورمزه ينضاف لرسالة الواتساب. ?m=clear يمسحه. */
+(function(){
+  var KEY='office_ref',DAYS=90,ref='';
+  function clean(s){s=String(s||'').trim();try{return s.replace(/[^\p{L}\p{N}_-]/gu,'').slice(0,30)}catch(e){return s.replace(/[^A-Za-z0-9_\-؀-ۿ]/g,'').slice(0,30)}}
+  try{
+    var q=new URLSearchParams(location.search),raw=q.get('m')||q.get('ref')||'';
+    if(raw.toLowerCase()==='clear'){localStorage.removeItem(KEY);return}
+    var saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+    if(saved&&(!saved.c||Date.now()-saved.t>DAYS*864e5)){saved=null;localStorage.removeItem(KEY)}
+    var fresh=clean(raw);
+    if(saved)ref=saved.c;
+    else if(fresh){ref=fresh;try{localStorage.setItem(KEY,JSON.stringify({c:fresh,t:Date.now()}))}catch(e){}}
+  }catch(e){ref=clean(new URLSearchParams(location.search).get('m'))}
+  if(!ref)return;
+  [].forEach.call(document.querySelectorAll('a[href^="https://wa.me/"]'),function(a){
+    var i=a.href.indexOf('?text='),base=i<0?a.href:a.href.slice(0,i),t='مكتب';
+    if(i>=0){try{t=decodeURIComponent(a.href.slice(i+6).replace(/\+/g,' '))}catch(e){}}
+    a.href=base+'?text='+encodeURIComponent(t+' (من طرف '+ref+')');
+  });
 })();
 </script>
 </body>
