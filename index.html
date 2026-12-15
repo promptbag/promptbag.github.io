@@ -287,6 +287,23 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media(max-width:760px){.float{display:block}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+
+<style id="ex-css">
+#examples .ex-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px;margin-top:28px}
+#examples .ex{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
+#examples .ex:hover{transform:translateY(-4px);border-color:rgba(242,179,92,.45);box-shadow:0 18px 50px rgba(0,0,0,.45)}
+#examples .ex-pic{position:relative;aspect-ratio:1/1;overflow:hidden;background:#000}
+#examples .ex-pic img{width:100%;height:100%;object-fit:cover;object-position:center 46%;display:block}
+#examples .ex-play{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:flex-start;padding:14px;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.65))}
+#examples .ex-play i{width:50px;height:50px;border-radius:50%;background:rgba(242,179,92,.95);display:grid;place-items:center;box-shadow:0 0 0 7px rgba(242,179,92,.18)}
+#examples .ex-play i:after{content:"";border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #1b1206;margin-left:4px}
+#examples .ex-kind{position:absolute;top:12px;right:12px;padding:5px 12px;border-radius:999px;background:rgba(10,13,18,.75);border:1px solid rgba(255,255,255,.15);font-size:13px;font-weight:700}
+#examples .ex-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+#examples .ex-body b{font-size:19px}
+#examples .ex-body span{color:var(--mut);font-size:15px;line-height:1.7}
+#examples .ex-go{margin-top:auto;padding-top:8px;color:var(--gold);font-weight:800;font-size:15px}
+#examples .ex-note{margin-top:18px;color:var(--dim);font-size:13.5px;text-align:center}
+</style>
 </head>
 <body>
 
@@ -296,6 +313,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <nav class="nav" aria-label="أقسام الصفحة">
       <a href="#how">كيف يشتغل</a>
       <a href="#auto">الأتمتة</a>
+      <a href="#examples">نماذج</a>
       <a href="#proof">مكتب حقيقي</a>
       <a href="#team">فريقك</a>
       <a href="#deliver">وش تستلم</a>
@@ -454,6 +472,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
+<section class="s" id="examples">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">نماذج حية</span><h2>شوف مكتبك الافتراضي شغّال على نشاط مثل نشاطك</h2><p>جهّزنا لكل نشاط نموذج: فيديو قصير يوريك الفريق وهو يشتغل، ومحادثة تجربها بنفسك. اضغط على أي واحد.</p></div>
+    <div class="ex-grid">
+      <a class="ex" href="demo/lamsat-alqamar/">
+        <div class="ex-pic"><img src="demo/lamsat-alqamar/poster.jpg" alt="نموذج حي: صالون لمسة القمر" loading="lazy"><span class="ex-kind">صالون نسائي</span><span class="ex-play"><i></i></span></div>
+        <div class="ex-body"><b>صالون لمسة القمر</b><span>عميلة تكتب الساعة ١١ بالليل، وموظفة الاستقبال تعطيها المواعيد المتاحة وتحجز لها خلال ثواني.</span><span class="ex-go">افتح النموذج وجرّبه ←</span></div>
+      </a>
+      <a class="ex" href="demo/planet-dental/">
+        <div class="ex-pic"><img src="demo/planet-dental/poster.jpg" alt="نموذج حي: عيادات كوكب الأسنان" loading="lazy"><span class="ex-kind">عيادة أسنان</span><span class="ex-play"><i></i></span></div>
+        <div class="ex-body"><b>عيادات كوكب الأسنان</b><span>مريض فيه ألم يكتب للعيادة، ويتصنف حالة أولوية ويتحجز له أقرب موعد.</span><span class="ex-go">افتح النموذج وجرّبه ←</span></div>
+      </a>
+      <a class="ex" href="demo/alnusoor-realestate/">
+        <div class="ex-pic"><img src="demo/alnusoor-realestate/poster.jpg" alt="نموذج حي: النسور العقارية" loading="lazy"><span class="ex-kind">مكتب عقار</span><span class="ex-play"><i></i></span></div>
+        <div class="ex-body"><b>النسور العقارية</b><span>عميل يدوّر شقة يكتب للمكتب، فيُسأل عن طلبه ويتصنف عميل جاد، وتوصل للمكتب بطاقة فيها طلبه.</span><span class="ex-go">افتح النموذج وجرّبه ←</span></div>
+      </a>
+    </div>
+    <p class="ex-note">نماذج تجريبية بنيناها من معلومات هذي الأنشطة المنشورة للعامة، عشان توضّح الفكرة. هي مو عملاء لنا، ولا تمثّلهم.</p>
+  </div>
+</section>
 <section class="s" id="team">
   <div class="wrap">
     <div class="sh"><span class="eyebrow">فريقك</span><h2>خمسة أساسيين في كل مكتب، وموظفين على مقاس نشاطك</h2><p>الأسماء والأسلوب والقواعد نكتبها معك، والفريق يقرأ ملفات نشاطك نفسها: خدماتك وأسعارك وأوقاتك وطريقة كلامك.</p></div>
