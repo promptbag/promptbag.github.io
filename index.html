@@ -146,7 +146,7 @@ section.s{padding:clamp(64px,9vw,110px) 0}
 /* team tabs */
 .core{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:34px}
 @media(max-width:1000px){.core{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.core{grid-template-columns:1fr}}
+@media(max-width:340px){.core{grid-template-columns:1fr}}
 .core .card{padding:20px}
 .core .card b{display:block;font-size:18px;margin-bottom:4px}
 .core .card span{color:var(--mut);font-size:15px;line-height:1.6;display:block}
@@ -286,10 +286,59 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .float .btn{width:100%}
 @media(max-width:760px){.float{display:block}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ترتيب الصفحة 2026-12-16: أقسام أقل، وتبويبات وطي بدل التكرار */
+section.s{padding:clamp(52px,7vw,88px) 0}
+.sh{margin-bottom:30px}
+#examples{background:var(--bg2);border-block:1px solid var(--line)}
+.steps2{list-style:none;margin:0;padding:0}
+.steps2 li{counter-increment:s2;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps2{counter-reset:s2}
+.steps2 li:last-child{border-bottom:0}
+.steps2 li::before{content:counter(s2,arabic-indic);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(242,179,92,.12);color:var(--gold);font-weight:800}
+.steps2 li.you::before{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1b1206}
+.steps2 b{display:block;font-size:17px;line-height:1.45}
+.steps2 span{display:block;color:var(--mut);font-size:15px;line-height:1.6}
+#dtabs{margin-bottom:22px}
+.tpane[hidden]{display:none}
+.tpane .lead2{color:var(--mut);font-size:16px;margin:0 0 16px}
+.tiers.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.tiers.two{grid-template-columns:1fr}}
+#need .req{margin-top:0}
+.proofsplit{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.proofsplit .stats{grid-template-columns:repeat(2,minmax(0,1fr));margin:0;align-content:stretch}
+.proofsplit .stat{display:flex;flex-direction:column;justify-content:center}
+@media(max-width:900px){.proofsplit{grid-template-columns:1fr}}
+.proc.row{grid-template-columns:repeat(5,minmax(0,1fr));max-width:none}
+.proc.row .pr{grid-template-columns:1fr;gap:10px;padding:18px}
+.proc.row .pr .n{width:42px;height:42px;font-size:18px;border-radius:12px}
+.proc.row .pr b{font-size:17px}
+.proc.row .pr p{font-size:14.5px;line-height:1.65}
+@media(max-width:1000px){.proc.row{grid-template-columns:1fr;max-width:860px}.proc.row .pr{grid-template-columns:44px minmax(0,1fr);gap:14px;padding:16px}}
+details.more{margin-top:16px}
+details.more summary{font-size:16.5px}
+details.more .allpk{margin:0;padding:0 16px 16px}
+.faq{max-width:none;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+@media(max-width:900px){.faq{grid-template-columns:1fr;max-width:860px}}
+.faq.short details.x{display:none}
+.more-mob{display:none;margin-top:12px;background:transparent;font:inherit;font-weight:700;font-size:16px;color:var(--ink);cursor:pointer}
+@media(max-width:560px){
+  #t-do.short .autos .card:nth-child(n+5){display:none}
+  #t-do.short .more-mob{display:inline-flex}
+  #how .panel .mem,#how .panel .panel-h{display:none}
+  #how .panel .decide{margin-top:0}
+  .grid3 .card{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:14px;padding:18px}
+  .grid3 .card .ico{grid-row:span 2;margin:0;width:42px;height:42px}
+  .grid3 .card h3{font-size:19px;margin-bottom:2px}
+  .core{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .core .card{padding:14px}
+  .core .card b{font-size:16.5px}
+  .core .card span{font-size:14px}
+}
+.faq-more{margin-top:16px;background:transparent;font:inherit;font-weight:700;font-size:16px;color:var(--ink);cursor:pointer}
 </style>
 
 <style id="ex-css">
-#examples .ex-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px;margin-top:28px}
+#examples .ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-top:28px}
 #examples .ex{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
 #examples .ex:hover{transform:translateY(-4px);border-color:rgba(242,179,92,.45);box-shadow:0 18px 50px rgba(0,0,0,.45)}
 #examples .ex-pic{position:relative;aspect-ratio:1/1;overflow:hidden;background:#000}
@@ -311,13 +360,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap">
     <a class="brand" href="#"><span class="logo">م</span>مكتبك الافتراضي</a>
     <nav class="nav" aria-label="أقسام الصفحة">
-      <a href="#how">كيف يشتغل</a>
-      <a href="#auto">الأتمتة</a>
       <a href="#examples">نماذج</a>
-      <a href="#proof">مكتب حقيقي</a>
-      <a href="#team">فريقك</a>
-      <a href="#deliver">وش تستلم</a>
-      <a href="#limits">بصراحة</a>
+      <a href="#how">كيف يشتغل</a>
+      <a href="#auto">وش يسوي</a>
       <a href="#price">الباقات</a>
       <a href="#faq">أسئلة</a>
     </nav>
@@ -330,13 +375,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap">
     <span class="kicker"><i></i>امتلك فريق شركة كبيرة… حتى لو تدير مشروعك لحالك</span>
     <h1>موظفينك الجدد…<br><span class="gold">ولا واحد فيهم بشر</span></h1>
-    <p class="lead">نبني لك مكتب افتراضي بفريق ذكاء اصطناعي مصمّم على نشاطك أنت: مدير ينظّم الشغل، وسكرتير يرتّب مهامك، وموظفين للشغل المتكرر، ومراجع جودة يفحص كل شي قبل ما يوصلك. ومعه أتمتة كاملة تشتغل ٢٤ ساعة: الواتساب، والدفع، والفواتير، والمحاسبة، والضرايب، والتسويق والإعلانات. <b style="color:var(--ink)">الشغل عليهم، والقرار عندك.</b></p>
+    <p class="lead">نبني لك مكتب افتراضي بفريق ذكاء اصطناعي مصمّم على نشاطك، ومعه أتمتة تشتغل ٢٤ ساعة: يرد على عملائك في الواتساب، ويحجز ويذكّر، ويحصّل ويفوتر، ويرتّب لك التقارير. <b style="color:var(--ink)">الشغل عليهم، والقرار عندك.</b></p>
     <div class="cta-row">
       <a class="btn btn-gold" href="https://wa.me/966575338888?text=%D9%85%D9%83%D8%AA%D8%A8">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
         أرسل «مكتب» على الواتساب
       </a>
-      <a class="btn btn-ghost" href="#how">شوف كيف يشتغل</a>
+      <a class="btn btn-ghost" href="#examples">شوف نموذج حي</a>
     </div>
     <p style="margin-top:14px;font-size:15px;opacity:.85">ما تحب الواتساب؟ <a class="tally-link" style="color:var(--gold,#D4AF37);font-weight:700;text-decoration:underline" href="https://tally.so/r/LDdAG2?src=site-hero">عبّ نموذج دقيقة وحدة ونرسل لك تصوّر مكتبك</a></p>
     <div class="trust">
@@ -386,29 +431,39 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section class="s alt" id="how">
+<section class="s" id="examples">
   <div class="wrap">
-    <div class="sh"><span class="eyebrow">كيف يشتغل</span><h2>طلب واحد منك، وفريق كامل يتحرك</h2><p>كل شغلة تمشي بنفس الطريق، وكل خطوة تنحفظ في سجل تقدر ترجع له.</p></div>
-    <div class="flow">
-      <div class="step"><b>تكتب طلبك</b><span>أو توصل رسالة عميل، بكلامك العادي.</span></div>
-      <div class="step"><b>السكرتير يرتّبه</b><span>يحوّله لطلب واضح، ويسألك سؤال واحد إذا ناقص شي.</span></div>
-      <div class="step"><b>المدير يوزّعه</b><span>يختار الموظف المناسب ويعطيه أمر واضح.</span></div>
-      <div class="step"><b>الموظف يجهّزه</b><span>رد، تذكير، عرض سعر، تقرير، من ملفات نشاطك بس.</span></div>
-      <div class="step"><b>المدقق يراجعه</b><span>المعلومة والأسلوب والصلاحيات، قبل ما يوصلك.</span></div>
-      <div class="step you"><b>أنت تقرر</b><span>توافق أو تعدّل بضغطة، والفريق يكمّل.</span></div>
+    <div class="sh"><span class="eyebrow">نماذج حية</span><h2>شوف مكتبك الافتراضي شغّال على نشاط مثل نشاطك</h2><p>جهّزنا لكل نشاط نموذج: فيديو قصير يوريك الفريق وهو يشتغل، ومحادثة تجربها بنفسك. اضغط على أي واحد.</p></div>
+    <div class="ex-grid">
+      <a class="ex" href="demo/batal-dental/">
+        <div class="ex-pic"><img src="demo/batal-dental/poster.jpg" alt="نموذج حي: نموذج عيادة أسنان" loading="lazy"><span class="ex-kind">عيادة أسنان</span><span class="ex-play"><i></i></span></div>
+        <div class="ex-body"><b>نموذج عيادة أسنان</b><span>مريض يكتب بالليل يبغى زراعة: ينرد عليه وينحجز ويتذكّر، وبعد الكشف يوصله رابط الدفع والفاتورة، والتشخيص عند الطبيب.</span><span class="ex-go">افتح مكتبه وشوف الرحلة ←</span></div>
+      </a>
+      <a class="ex" href="demo/alsafwa-law/">
+        <div class="ex-pic"><img src="demo/alsafwa-law/poster.jpg" alt="نموذج حي: نموذج مكتب محاماة" loading="lazy"><span class="ex-kind">مكتب محاماة</span><span class="ex-play"><i></i></span></div>
+        <div class="ex-body"><b>نموذج مكتب محاماة</b><span>عميل يكتب بعد منتصف الليل يبغى استشارة: ينرد عليه وينرتّب طلبه للمحامي، ويوصله رابط المتجر ويتذكّر، وتنطلع الفاتورة، والرأي عند المحامي.</span><span class="ex-go">افتح مكتبه وشوف الرحلة ←</span></div>
+      </a>
+      <a class="ex" href="demo/awal-ebtisama-dental/">
+        <div class="ex-pic"><img src="demo/awal-ebtisama-dental/poster.jpg" alt="نموذج حي: نموذج عيادة أسنان" loading="lazy"><span class="ex-kind">عيادة أسنان</span><span class="ex-play"><i></i></span></div>
+        <div class="ex-body"><b>نموذج عيادة أسنان</b><span>مريض يكتب بعد الدوام عنده ألم: ينرد عليه ويتعلّم طلبه مستعجل، ويوصله رابط حجز المجمع ويتذكّر، وبعد الزيارة رابط الدفع والفاتورة، والتشخيص عند الطبيب.</span><span class="ex-go">افتح مكتبه وشوف الرحلة ←</span></div>
+      </a>
     </div>
+    <p class="ex-note">نماذج تجريبية بنيناها من معلومات هذي الأنشطة المنشورة للعامة، عشان توضّح الفكرة. هي مو عملاء لنا، ولا تمثّلهم.</p>
   </div>
 </section>
 
-<section class="s">
+<section class="s" id="how">
   <div class="wrap split">
     <div>
-      <div class="sh" style="margin-bottom:0"><span class="eyebrow">الشغل عليهم، والقرار عندك</span><h2>كل شي يحتاج موافقتك يوصلك في بطاقة وحدة</h2><p>تشوف مين يشتغل ووش يسوي، ووش خلص اليوم. وأي شي برا القواعد اللي اعتمدتها (خصم، سعر جديد، مبلغ يطلع من حسابك) ينتظرك.</p></div>
-      <ul class="ticks">
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>موجز الصبح وتقرير الليل بمواعيد تحددها أنت.</li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>لوحة حية: مين في اجتماع، ومين يشتغل، ووش ينتظر قرارك.</li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>الفريق يتعلم من أخطائه: أي خطأ يتكرر يطلع له تعديل مقترح، وما يتطبق إلا بموافقتك.</li>
-      </ul>
+      <div class="sh" style="margin-bottom:18px"><span class="eyebrow">كيف يشتغل</span><h2>طلب واحد منك، وفريق كامل يتحرك</h2><p>كل شغلة تمشي بنفس الطريق، وكل خطوة تنحفظ في سجل تقدر ترجع له. وأي شي برا القواعد اللي اعتمدتها (خصم، سعر جديد، مبلغ يطلع من حسابك) يوصلك في بطاقة وحدة.</p></div>
+      <ol class="steps2">
+        <li><div><b>تكتب طلبك</b><span>أو توصل رسالة عميل، بكلامك العادي.</span></div></li>
+        <li><div><b>السكرتير يرتّبه</b><span>يحوّله لطلب واضح، ويسألك سؤال واحد إذا ناقص شي.</span></div></li>
+        <li><div><b>المدير يوزّعه</b><span>يختار الموظف المناسب ويعطيه أمر واضح.</span></div></li>
+        <li><div><b>الموظف يجهّزه</b><span>رد، تذكير، عرض سعر، تقرير، من ملفات نشاطك بس.</span></div></li>
+        <li><div><b>المدقق يراجعه</b><span>المعلومة والأسلوب والصلاحيات، قبل ما يوصلك.</span></div></li>
+        <li class="you"><div><b>أنت تقرر</b><span>توافق أو تعدّل بضغطة، والفريق يكمّل.</span></div></li>
+      </ol>
     </div>
     <div>
       <div class="panel" aria-label="مثال توضيحي للوحة المكتب">
@@ -431,6 +486,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="s auto" id="auto">
   <div class="wrap">
     <div class="sh"><span class="eyebrow">أتمتة كاملة</span><h2>كل شي يمشي لحاله: من رسالة العميل لين الفاتورة والتقرير</h2><p>نربط فريقك بأدوات شغلك عن طريق <b style="color:var(--ink)">n8n</b>، فالشغل المتكرر يتنفّذ آلياً ٢٤ ساعة، حتى والكمبيوتر مطفي. وأنت تحدد القواعد والحدود مرة وحدة.</p></div>
+    <div class="tabs" role="tablist" aria-label="وش يسوي مكتبك" id="dtabs">
+      <button type="button" role="tab" id="tb-do" aria-controls="t-do" aria-selected="true">يسويه لحاله</button>
+      <button type="button" role="tab" id="tb-limits" aria-controls="limits" aria-selected="false">حدوده بصراحة</button>
+      <button type="button" role="tab" id="tb-deliver" aria-controls="deliver" aria-selected="false">وش تستلم</button>
+      <button type="button" role="tab" id="tb-need" aria-controls="need" aria-selected="false">وش تحتاج عندك</button>
+    </div>
+    <div class="tpane" id="t-do" role="tabpanel" aria-labelledby="tb-do">
     <div class="autos">
       <div class="card"><span class="role-tag">واتساب</span><b>يرد على عملائك ٢٤ ساعة</b><span>من معلومات نشاطك المعتمدة: يجاوب، ويحجز، ويتابع اللي ما كمّل، ويحوّل لك اللي يحتاجك.</span></div>
       <div class="card"><span class="role-tag">مواعيد</span><b>الحجز والتذكير</b><span>يحجز في تقويمك، ويذكّر العميل قبل موعده، ويعيد جدولة اللي غاب.</span></div>
@@ -442,56 +504,62 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="card"><span class="role-tag">إعلانات</span><b>إعلاناتك تحت المتابعة</b><span>تقرير يومي لإعلاناتك وتوصية بوش توقف ووش تقوّي، والتنفيذ الآلي على المنصات اللي تعتمد الربط، وبموافقتك.</span></div>
       <div class="card"><span class="role-tag">تقارير</span><b>كل شي يوصلك على جوالك</b><span>موجز الصبح وتقرير الليل والموافقات توصلك على الواتساب، وترد عليها بكلمة.</span></div>
     </div>
-    <div class="guard">
-      <b>حدودك تبقى حدودك</b>
-      <p>الأتمتة تمشي داخل القواعد اللي تعتمدها. وأي مبلغ يطلع من حسابك، أو رفع في ميزانية الإعلانات، ينتظر موافقتك، والإقرار تقدّمه أنت أو محاسبك. وكل الحسابات (واتساب، الدفع، المحاسبة، الإعلانات) باسمك، وما نمسك كلمات مرورك.</p>
+    <button type="button" class="btn btn-ghost more-mob" id="autoMore">باقي اللي يسويه (٥)</button>
+    </div>
+    <div class="tpane" id="limits" role="tabpanel" aria-labelledby="tb-limits">
+      <p class="lead2">بصراحة قبل ما تدفع: نكتب هالحدود في ملف قواعد مكتبك، والمدقق يرجّع أي شي يتعداها.</p>
+      <div class="tiers two">
+      <div class="tier t-ask"><h3>ينتظر موافقتك</h3><ul><li>أي مبلغ يطلع من حسابك</li><li>أي خصم أو سعر برا القائمة</li><li>رفع ميزانية الإعلانات</li><li>التنفيذ الآلي في الإعلانات (على المنصات اللي تعتمد الربط)</li><li>أي تعديل على تعليمات موظف</li></ul></div>
+      <div class="tier t-no"><h3>ما يسويه أبد</h3><ul><li>يطلب من عميلك رقم بطاقة أو رمز تحقق (الدفع من رابط البوابة بس)</li><li>يمسك كلمات مرورك أو يدخل حسابك البنكي</li><li>يوعد عميلك بنتيجة أو سعر من برا القائمة</li><li>يعطي رأي طبي أو قانوني نهائي</li></ul></div>
+      </div>
+    </div>
+    <div class="tpane" id="deliver" role="tabpanel" aria-labelledby="tb-deliver">
+      <p class="lead2">شركة صغيرة كاملة على جهازك، باسمك. مو برنامج جاهز تعبّيه، فريق نصمّمه على شغلك أنت ونسلّمه لك شغّال.</p>
+    <div class="deliver">
+      <div class="card"><b>فريق بأدوار وعقود</b><span>مدير وسكرتير ومراجع جودة، وموظفين للشغل المتكرر في نشاطك. لكل واحد اسم ومسؤوليات وصلاحيات مكتوبة.</span></div>
+      <div class="card"><b>أتمتة مربوطة بأدواتك</b><span>واتساب، ودفع، وفواتير، ومحاسبة، وضرايب، وتسويق وإعلانات، على n8n وتشتغل ٢٤ ساعة.</span></div>
+      <div class="card"><b>يوم عمل مجدول</b><span>خطة الصبح، وتنفيذ، ومراجعة، وتقرير آخر اليوم، بمواعيد تحددها أنت.</span></div>
+      <div class="card"><b>مكتب مرئي وصفحة قرارات</b><span>تشوف فريقك وهو يشتغل وتكلّمه، وكل شي يحتاجك يوصلك في بطاقة بتوصية المدير.</span></div>
+      <div class="card"><b>ملفات شركتك</b><span>خدماتك وأسعارك وأسلوبك وخطوطك الحمراء. الفريق يقراها قبل أي شغل، وما يطلع عنها.</span></div>
+      <div class="card"><b>دليل تشغيل بالعربي</b><span>كيف تعطي الأوامر، وتراجع، وتضيف موظف، بكلام بسيط بدون برمجة.</span></div>
+    </div>
+    </div>
+    <div class="tpane" id="need" role="tabpanel" aria-labelledby="tb-need">
+    <div class="req">
+      <div><b>كمبيوتر</b><span>ويندوز ١٠ أو ١١، أو ماك بنظام ١٤ وأحدث.</span></div>
+      <div><b>ذاكرة ومساحة</b><span>٨ جيجا ذاكرة (١٦ أفضل)، و٢٥ جيجا مساحة فاضية.</span></div>
+      <div><b>إنترنت ثابت</b><span>الفريق يشتغل لما الجهاز شغّال، والأتمتة تشتغل على السحابة ٢٤ ساعة.</span></div>
+      <div><b>حساباتك باسمك</b><span>Claude (من ٢٠ دولار بالشهر)، ورصيد Claude API للردود (غير اشتراك Claude)، وواتساب للأعمال، وبوابة الدفع، وبرنامج المحاسبة. نجهّزها معك.</span></div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>واتساب</b><p>نربط رقم منشأتك بواتساب للأعمال (API) عن طريق n8n، والرد يطلع آلياً ٢٤ ساعة. رسائل واتساب لها رسوم من Meta حسب عددها، ونحسبها لك قبل التعاقد. ورصيد Claude API للردود على عملائك غير اشتراك Claude.</p></div>
+      <div class="fact"><b>جهازك وحساباتك</b><p>الفريق يشتغل على جهازك وعلى اشتراك Claude باسمك، والأتمتة تشتغل على السحابة ٢٤ ساعة. الحسابات باسمك، وبيانات الأتمتة تمر على مزوديها (واتساب وn8n وClaude والدفع والمحاسبة).</p></div>
+    </div>
     </div>
   </div>
 </section>
 
 <section class="s alt" id="proof">
   <div class="wrap">
-    <div class="sh"><span class="eyebrow">ما نقول لك اشتغلنا… نوريك</span><h2>هذا مكتب حقيقي شغّال الحين</h2><p>اللي نبنيه لك مأخوذ من مكتب فيه ١٠ موظفين ذكاء اصطناعي، يشتغلون كل يوم على أوامر صاحبه: يكتبون وينتجون ويراجعون ويرفعون له التقارير. اللقطات تحت من نظامه الفعلي.</p></div>
+    <div class="sh"><span class="eyebrow">ما نقول لك اشتغلنا… نوريك</span><h2>هذا مكتب حقيقي شغّال الحين</h2><p>اللي نبنيه لك مأخوذ من مكتب فيه ١٠ موظفين ذكاء اصطناعي، يشتغلون كل يوم على أوامر صاحبه: يكتبون وينتجون ويراجعون ويرفعون له التقارير.</p></div>
     <div class="real">
-      <figure class="shot" style="margin:0">
-        <img src="real-office.jpg" srcset="real-office-1100.jpg 1100w, real-office.jpg 1958w" sizes="(max-width:1180px) 100vw, 1100px" width="1958" height="1017" alt="لقطة من المكتب الحي: موظفون في أماكنهم، كل واحد باسمه ودوره، وغرفة الاجتماعات والاستراحة" loading="lazy">
-        <span class="tag"><i></i>المكتب الحي<span class="tx"> · كل موظف يتحرك حسب شغله</span></span>
-      </figure>
-      <div class="stats">
-        <div class="stat"><b>١٠</b><span>موظفين، لكل واحد عقد ومسؤوليات وصلاحيات</span></div>
-        <div class="stat"><b>٩٤</b><span>أمر من صاحب المكتب خلّصه الفريق وقفله برقمه</span></div>
-        <div class="stat"><b>٥</b><span>صفحات تحكم: القرارات، المكتب الحي، الكاميرات، المهام، العقود</span></div>
-        <div class="stat"><b>١٠</b><span>دقايق بين جولة شغل والثانية، لين تخلص المهام</span></div>
+      <div class="proofsplit">
+        <figure class="shot" style="margin:0">
+          <img src="office-live.jpg" srcset="office-live-1100.jpg 1100w, office-live.jpg 1958w" sizes="(max-width:900px) 100vw, 720px" width="1958" height="1017" alt="لقطة من المكتب الحي: الموظفين العشرة في أماكنهم، كل واحد باسمه، وغرفة الاجتماعات والاستراحة" loading="lazy">
+          <span class="tag"><i></i>المكتب الحي<span class="tx"> · كل موظف يتحرك حسب شغله</span></span>
+        </figure>
+        <div class="stats">
+          <div class="stat"><b>١٠</b><span>موظفين، لكل واحد عقد ومسؤوليات وصلاحيات</span></div>
+          <div class="stat"><b>١٦٩</b><span>أمر من صاحب المكتب خلّصه الفريق وقفله برقمه</span></div>
+          <div class="stat"><b>٥</b><span>صفحات تحكم: القرارات، المكتب الحي، الكاميرات، المهام، العقود</span></div>
+          <div class="stat"><b>١٠</b><span>دقايق بين جولة شغل والثانية، لين تخلص المهام</span></div>
+        </div>
       </div>
-      <figure class="shot" style="margin:0">
-        <img src="real-team-cams.jpg" width="1330" height="417" alt="غرفة التحكم: كاميرا على كل موظف باسمه ودوره" loading="lazy">
-      </figure>
-      <p class="realcap" style="margin-top:-6px"><b style="color:var(--ink)">غرفة التحكم:</b> كاميرا على كل موظف، باسمه ودوره وحالته</p>
-      <p class="realcap">لقطات من نظام المكتب الفعلي (١٢ ديسمبر ٢٠٢٦) · الشخصيات مولّدة بالذكاء الاصطناعي</p>
+      <p class="realcap">لقطة من نظام المكتب الفعلي (١٦ ديسمبر ٢٠٢٦) · الشخصيات مولّدة بالذكاء الاصطناعي</p>
     </div>
   </div>
 </section>
 
-<section class="s" id="examples">
-  <div class="wrap">
-    <div class="sh"><span class="eyebrow">نماذج حية</span><h2>شوف مكتبك الافتراضي شغّال على نشاط مثل نشاطك</h2><p>جهّزنا لكل نشاط نموذج: فيديو قصير يوريك الفريق وهو يشتغل، ومحادثة تجربها بنفسك. اضغط على أي واحد.</p></div>
-    <div class="ex-grid">
-      <a class="ex" href="demo/batal-dental/">
-        <div class="ex-pic"><img src="demo/batal-dental/poster.jpg" alt="نموذج حي: نموذج عيادة أسنان" loading="lazy"><span class="ex-kind">عيادة أسنان</span><span class="ex-play"><i></i></span></div>
-        <div class="ex-body"><b>نموذج عيادة أسنان</b><span>مريض يكتب بالليل يبغى زراعة: ينرد عليه وينحجز ويتذكّر، وبعد الكشف يوصله رابط الدفع والفاتورة، والتشخيص عند الطبيب.</span><span class="ex-go">افتح مكتبه وشوف الرحلة ←</span></div>
-      </a>
-      <a class="ex" href="demo/alsafwa-law/">
-        <div class="ex-pic"><img src="demo/alsafwa-law/poster.jpg" alt="نموذج حي: نموذج مكتب محاماة" loading="lazy"><span class="ex-kind">مكتب محاماة</span><span class="ex-play"><i></i></span></div>
-        <div class="ex-body"><b>نموذج مكتب محاماة</b><span>عميل يكتب بعد منتصف الليل يبغى استشارة: ينرد عليه وينرتّب طلبه للمحامي، ويوصله رابط المتجر ويتذكّر، وتنطلع الفاتورة، والرأي عند المحامي.</span><span class="ex-go">افتح مكتبه وشوف الرحلة ←</span></div>
-      </a>
-      <a class="ex" href="demo/awal-ebtisama-dental/">
-        <div class="ex-pic"><img src="demo/awal-ebtisama-dental/poster.jpg" alt="نموذج حي: نموذج عيادة أسنان" loading="lazy"><span class="ex-kind">عيادة أسنان</span><span class="ex-play"><i></i></span></div>
-        <div class="ex-body"><b>نموذج عيادة أسنان</b><span>مريض يكتب بعد الدوام عنده ألم: ينرد عليه ويتعلّم طلبه مستعجل، ويوصله رابط حجز المجمع ويتذكّر، وبعد الزيارة رابط الدفع والفاتورة، والتشخيص عند الطبيب.</span><span class="ex-go">افتح مكتبه وشوف الرحلة ←</span></div>
-      </a>
-    </div>
-    <p class="ex-note">نماذج تجريبية بنيناها من معلومات هذي الأنشطة المنشورة للعامة، عشان توضّح الفكرة. هي مو عملاء لنا، ولا تمثّلهم.</p>
-  </div>
-</section>
 <section class="s" id="team">
   <div class="wrap">
     <div class="sh"><span class="eyebrow">فريقك</span><h2>خمسة أساسيين في كل مكتب، وموظفين على مقاس نشاطك</h2><p>الأسماء والأسلوب والقواعد نكتبها معك، والفريق يقرأ ملفات نشاطك نفسها: خدماتك وأسعارك وأوقاتك وطريقة كلامك.</p></div>
@@ -506,57 +574,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="tabs" role="tablist" aria-label="نوع النشاط" id="tabs"></div>
     <div class="agents" id="agents" role="tabpanel" aria-live="polite"></div>
     <p class="note" style="text-align:right">أمثلة من دليل التأسيس. نختار الموظفين معك في المعاينة.</p>
-
-    <div class="cams" aria-label="لقطات توضيحية من مكتب عيادة">
-      <div class="cam"><img src="cam-meeting.jpg" alt="غرفة الاجتماعات في المشهد التوضيحي" loading="lazy" width="900" height="604"><span>غرفة الاجتماعات</span></div>
-      <div class="cam"><img src="cam-work.jpg" alt="منطقة العمل في المشهد التوضيحي" loading="lazy" width="900" height="604"><span>منطقة العمل</span></div>
-      <div class="cam"><img src="cam-manager.jpg" alt="مكتب المدير في المشهد التوضيحي" loading="lazy" width="900" height="604"><span>مكتب المدير</span></div>
-      <div class="cam"><img src="cam-coffee.jpg" alt="ركن القهوة في المشهد التوضيحي" loading="lazy" width="900" height="705"><span>ركن القهوة</span></div>
-    </div>
-    <p class="note">مشاهد توضيحية، والشخصيات مولّدة بالذكاء الاصطناعي</p>
-  </div>
-</section>
-
-<section class="s alt" id="limits">
-  <div class="wrap">
-    <div class="sh"><span class="eyebrow">بصراحة قبل ما تدفع</span><h2>وش يسوي لحاله، ووش ينتظرك، ووش ما يسويه أبد</h2><p>نكتب هالحدود في ملف قواعد مكتبك، والمدقق يرجّع أي شي يتعداها.</p></div>
-    <div class="tiers">
-      <div class="tier t-ok"><h3>يسويه لحاله</h3><ul><li>يرد على عملائك في الواتساب من معلومات نشاطك المعتمدة</li><li>يحجز ويذكّر ويتابع اللي ما كمّل</li><li>يرسل روابط الدفع، ويسجّل المحاسبة</li><li>يصدر الفواتير (المتوافقة مع «فاتورة» للمنشآت المسجلة في الضريبة، من برنامج محاسبة يدعم الربط)</li><li>يكتب المحتوى ويجدوله، وينشر على المنصات اللي تسمح بالنشر الآلي، والباقي يوصلك جاهز بضغطة</li><li>يجهّز تقرير يومي لإعلاناتك وتوصية بوش توقف ووش تقوّي</li><li>يجهّز التقارير ومسودة الإقرار من دفاترك</li></ul></div>
-      <div class="tier t-ask"><h3>ينتظر موافقتك</h3><ul><li>أي مبلغ يطلع من حسابك</li><li>أي خصم أو سعر برا القائمة</li><li>رفع ميزانية الإعلانات</li><li>التنفيذ الآلي في الإعلانات (على المنصات اللي تعتمد الربط)</li><li>أي تعديل على تعليمات موظف</li></ul></div>
-      <div class="tier t-no"><h3>ما يسويه أبد</h3><ul><li>يطلب من عميلك رقم بطاقة أو رمز تحقق (الدفع من رابط البوابة بس)</li><li>يمسك كلمات مرورك أو يدخل حسابك البنكي</li><li>يوعد عميلك بنتيجة أو سعر من برا القائمة</li><li>يعطي رأي طبي أو قانوني نهائي</li></ul></div>
-    </div>
-    <div class="facts">
-      <div class="fact"><b>واتساب</b><p>نربط رقم منشأتك بواتساب للأعمال (API) عن طريق n8n، والرد يطلع آلياً ٢٤ ساعة. رسائل واتساب لها رسوم من Meta حسب عددها، ونحسبها لك قبل التعاقد. ورصيد Claude API للردود على عملائك غير اشتراك Claude.</p></div>
-      <div class="fact"><b>جهازك وحساباتك</b><p>الفريق يشتغل على جهازك وعلى اشتراك Claude باسمك، والأتمتة تشتغل على السحابة ٢٤ ساعة. الحسابات باسمك، وبيانات الأتمتة تمر على مزوديها (واتساب وn8n وClaude والدفع والمحاسبة).</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="s" id="deliver">
-  <div class="wrap">
-    <div class="sh"><span class="eyebrow">وش تستلم</span><h2>شركة صغيرة كاملة على جهازك، باسمك</h2><p>مو برنامج جاهز تعبّيه، فريق نصمّمه على شغلك أنت ونسلّمه لك شغّال.</p></div>
-    <div class="deliver">
-      <div class="card"><b>فريق بأدوار وعقود</b><span>مدير وسكرتير ومراجع جودة، وموظفين للشغل المتكرر في نشاطك. لكل واحد اسم ومسؤوليات وصلاحيات مكتوبة.</span></div>
-      <div class="card"><b>أتمتة مربوطة بأدواتك</b><span>واتساب، ودفع، وفواتير، ومحاسبة، وضرايب، وتسويق وإعلانات، على n8n وتشتغل ٢٤ ساعة.</span></div>
-      <div class="card"><b>يوم عمل مجدول</b><span>خطة الصبح، وتنفيذ، ومراجعة، وتقرير آخر اليوم، بمواعيد تحددها أنت.</span></div>
-      <div class="card"><b>مكتب مرئي وصفحة قرارات</b><span>تشوف فريقك وهو يشتغل وتكلّمه، وكل شي يحتاجك يوصلك في بطاقة بتوصية المدير.</span></div>
-      <div class="card"><b>ملفات شركتك</b><span>خدماتك وأسعارك وأسلوبك وخطوطك الحمراء. الفريق يقراها قبل أي شغل، وما يطلع عنها.</span></div>
-      <div class="card"><b>دليل تشغيل بالعربي</b><span>كيف تعطي الأوامر، وتراجع، وتضيف موظف، بكلام بسيط بدون برمجة.</span></div>
-    </div>
-    <h3 style="margin:34px 0 0;font-size:21px">وش تحتاج عندك</h3>
-    <div class="req">
-      <div><b>كمبيوتر</b><span>ويندوز ١٠ أو ١١، أو ماك بنظام ١٤ وأحدث.</span></div>
-      <div><b>ذاكرة ومساحة</b><span>٨ جيجا ذاكرة (١٦ أفضل)، و٢٥ جيجا مساحة فاضية.</span></div>
-      <div><b>إنترنت ثابت</b><span>الفريق يشتغل لما الجهاز شغّال، والأتمتة تشتغل على السحابة ٢٤ ساعة.</span></div>
-      <div><b>حساباتك باسمك</b><span>Claude (من ٢٠ دولار بالشهر)، ورصيد Claude API للردود (غير اشتراك Claude)، وواتساب للأعمال، وبوابة الدفع، وبرنامج المحاسبة. نجهّزها معك.</span></div>
-    </div>
   </div>
 </section>
 
 <section class="s alt" id="start">
   <div class="wrap">
     <div class="sh"><span class="eyebrow">كيف نبدأ</span><h2>من أول رسالة لين يشتغل مكتبك</h2></div>
-    <div class="proc">
+    <div class="proc row">
       <div class="pr"><span class="n">١</span><div><b>معاينة مجانية<span class="free">مجاناً</span></b><p>ترسل «مكتب» ونوع نشاطك. جلسة ٣٠ دقيقة عن بُعد، وورقة «فريقك المقترح» فيها أسماء الموظفين ومهامهم وصلاحياتهم، ونموذج مهمة وحدة من شغلك أنت.</p></div></div>
       <div class="pr"><span class="n">٢</span><div><b>العرض والاتفاق</b><p>نرسل لك عرض مكتوب فيه فريقك والأتمتة والسعر ومدة التسليم وطريقة الدفع، ونعبّي معك طلباتك: خدماتك وأسعارك وأسلوبك والقنوات اللي تستخدمها وخطوطك الحمراء.</p></div></div>
       <div class="pr"><span class="n">٣</span><div><b>نأسس المكتب على جهازك عن بُعد</b><p>الفريق وملفات نشاطك وقواعده، على حسابك وباسمك، وما نمسك كلمات مرورك.</p></div></div>
@@ -617,6 +641,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       </div>
     </div>
 
+    <details class="more"><summary>اللي في كل الباقات، والإضافات بالقطعة</summary>
     <div class="allpk">
       <div>
         <b>في كل الباقات</b>
@@ -641,6 +666,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <a class="btn btn-ghost" style="margin-top:14px" href="https://wa.me/966575338888?text=%D9%85%D9%83%D8%AA%D8%A8%20-%20%D8%A5%D8%B6%D8%A7%D9%81%D8%A9">اسأل عن إضافة</a>
       </div>
     </div>
+    </details>
     <p class="pnote">الأسعار بالريال. اشتراكات أدوات الأتمتة مو داخلة في أي باقة: اشتراك Claude، واشتراك n8n، ورصيد Claude API للردود على عملائك (غير اشتراك Claude، ويتحاسب حسب الاستخدام)، ورسائل واتساب من Meta، ورسوم بوابة الدفع، وبرنامج المحاسبة، وميزانية الإعلانات. تكون باسمك وتدفعها لمزوّدها مباشرة، ونحسبها لك بالريال قبل ما تدفع شي. وطريقة الدفع ومدة التسليم نحددها في العرض بعد ما نتواصل.</p>
   </div>
 </section>
@@ -648,23 +674,24 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="s alt" id="faq">
   <div class="wrap">
     <div class="sh"><span class="eyebrow">أسئلة متكررة</span><h2>اللي يسألونه قبل ما يبدون</h2></div>
-    <div class="faq">
+    <div class="faq" id="faqList">
       <details><summary>أحتاج خبرة تقنية أو برمجة؟</summary><p>لا. نحن نأسس المكتب عن بُعد، وأنت تكلمه بكلامك العادي، وتعتمد من البطاقات.</p></details>
-      <details><summary>وش أحتاج عندي؟</summary><p>كمبيوتر ويندوز ١٠ أو ١١ أو ماك بنظام ١٤ وأحدث، بذاكرة ٨ جيجا على الأقل، وإنترنت ثابت، واشتراك Claude باسمك. والجهاز يكون شغّال وقت الدوام، لأن الفريق يشتغل عليه.</p></details>
       <details><summary>يرد على عملائي لحاله؟</summary><p>إيه. نربط رقم منشأتك بواتساب للأعمال عن طريق n8n، ويرد ٢٤ ساعة من معلومات نشاطك المعتمدة، ويحجز ويذكّر، ويحوّل لك أي شي برا القواعد. ورسائل واتساب لها رسوم من Meta حسب عددها.</p></details>
       <details><summary>يتعامل مع فلوسي؟</summary><p>يرسل روابط الدفع، ويتأكد إن المبلغ وصل، ويصدر الفاتورة، ويسجّلها في المحاسبة. لكن ما يطلع ريال من حسابك إلا بموافقتك، وما نمسك كلمات مرورك.</p></details>
-      <details><summary>وش n8n؟</summary><p>منصة أتمتة تربط أدواتك ببعض (واتساب، الدفع، المحاسبة، الإعلانات)، وتشغّل الخطوات لحالها على السحابة ٢٤ ساعة. نبنيها ونديرها لك، وما تحتاج تتعامل معها.</p></details>
-      <details><summary>وين تكون بياناتي؟</summary><p>ملفات المكتب على جهازك، والحسابات باسمك، وبيانات الأتمتة تمر على مزوديها (واتساب وn8n وClaude والدفع والمحاسبة). وما نمسك كلمات مرورك، وما ندخل في المكتب بيانات حساسة مثل الهويات أو الملفات الطبية أو الحسابات البنكية.</p></details>
-      <details><summary>مين يملك المكتب؟</summary><p>أنت. الفريق والملفات اللي نبنيها لك ملكك، وعلى جهازك وحسابك.</p></details>
       <details><summary>متى أدفع، ومتى أستلم؟</summary><p>بعد ما نتواصل ونسوي لك المعاينة، نرسل لك عرض مكتوب فيه السعر وطريقة الدفع ومدة التسليم حسب حجم شغلك. وما تدفع شي قبل ما توافق على العرض.</p></details>
       <details><summary>وش الفرق عن ChatGPT أو إني أستخدم Claude بنفسي؟</summary><p>الشات ينتظر سؤالك ويبدأ من الصفر كل مرة. المكتب فريق بأدوار وخطة يوم وتقارير، مبني على نشاطك، ويشتغل حتى لو ما سألت. واللي تدفع عليه تصميم الفريق على شغلك، والوقت اللي توفره، والتطوير كل شهر.</p></details>
-      <details><summary>يشتغل بدون تدخلي؟</summary><p>الأتمتة تمشي لحالها ٢٤ ساعة، والقرارات المهمة ترجع لك على الواتساب. تحتاج دقايق كل يوم تراجع وتوافق.</p></details>
-      <details><summary>يغنيني عن الموظفين؟</summary><p>يشيل عنك الشغل المتكرر ويأخر حاجتك للتوظيف، لكن ما يبدل شخص شغله ميداني أو يحتاج حضور.</p></details>
-      <details><summary>كم يوفر علي؟</summary><p>نحسبها معك في المعاينة من ساعات شغلك المتكرر، وما نعطيك رقم قبل ما نشوف شغلك.</p></details>
-      <details><summary>لو وقفت اشتراك Claude؟</summary><p>الفريق يوقف شغله، وملفاته وتقاريره تبقى عندك، ويرجع يشتغل أول ما تجدد.</p></details>
-      <details><summary>أقدر أتابعه من الجوال؟</summary><p>إيه. الموافقات والتقارير توصلك على الواتساب وترد عليها من جوالك، ولوحة المكتب الكاملة على الكمبيوتر.</p></details>
       <details><summary>يناسب نشاطي؟</summary><p>عندنا أمثلة جاهزة لوكالات التسويق وصنّاع المحتوى والمتاجر والعقار والعيادات والمطاعم والمحاماة والتدريب والمقاولات، والمعاينة المجانية تحدد قبل ما تدفع.</p></details>
+      <details><summary>وش أحتاج عندي؟</summary><p>كمبيوتر ويندوز ١٠ أو ١١ أو ماك بنظام ١٤ وأحدث، بذاكرة ٨ جيجا على الأقل، وإنترنت ثابت، واشتراك Claude باسمك. والجهاز يكون شغّال وقت الدوام، لأن الفريق يشتغل عليه.</p></details>
+      <details><summary>وين تكون بياناتي؟</summary><p>ملفات المكتب على جهازك، والحسابات باسمك، وبيانات الأتمتة تمر على مزوديها (واتساب وn8n وClaude والدفع والمحاسبة). وما نمسك كلمات مرورك، وما ندخل في المكتب بيانات حساسة مثل الهويات أو الملفات الطبية أو الحسابات البنكية.</p></details>
+      <details class="x"><summary>وش n8n؟</summary><p>منصة أتمتة تربط أدواتك ببعض (واتساب، الدفع، المحاسبة، الإعلانات)، وتشغّل الخطوات لحالها على السحابة ٢٤ ساعة. نبنيها ونديرها لك، وما تحتاج تتعامل معها.</p></details>
+      <details class="x"><summary>مين يملك المكتب؟</summary><p>أنت. الفريق والملفات اللي نبنيها لك ملكك، وعلى جهازك وحسابك.</p></details>
+      <details class="x"><summary>يشتغل بدون تدخلي؟</summary><p>الأتمتة تمشي لحالها ٢٤ ساعة، والقرارات المهمة ترجع لك على الواتساب. تحتاج دقايق كل يوم تراجع وتوافق.</p></details>
+      <details class="x"><summary>يغنيني عن الموظفين؟</summary><p>يشيل عنك الشغل المتكرر ويأخر حاجتك للتوظيف، لكن ما يبدل شخص شغله ميداني أو يحتاج حضور.</p></details>
+      <details class="x"><summary>كم يوفر علي؟</summary><p>نحسبها معك في المعاينة من ساعات شغلك المتكرر، وما نعطيك رقم قبل ما نشوف شغلك.</p></details>
+      <details class="x"><summary>لو وقفت اشتراك Claude؟</summary><p>الفريق يوقف شغله، وملفاته وتقاريره تبقى عندك، ويرجع يشتغل أول ما تجدد.</p></details>
+      <details class="x"><summary>أقدر أتابعه من الجوال؟</summary><p>إيه. الموافقات والتقارير توصلك على الواتساب وترد عليها من جوالك، ولوحة المكتب الكاملة على الكمبيوتر.</p></details>
     </div>
+    <button type="button" class="btn btn-ghost faq-more" id="faqMore" hidden>باقي الأسئلة (٧)</button>
   </div>
 </section>
 
@@ -705,7 +732,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function show(i){
     [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});
-    box.innerHTML=T[i][1].map(function(a){return '<div class="agent"><div class="ah"><span class="av">'+esc(a[0][0])+'</span><div><b>'+esc(a[0])+'</b><small>'+esc(a[1])+'</small></div></div><ul>'+a[2].map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul><div class="ask">ينتظر موافقتك: '+esc(a[3])+'</div></div>'}).join('');
+    box.innerHTML=T[i][1].map(function(a){return '<div class="agent"><div class="ah"><span class="av">'+esc(a[0][0])+'</span><div><b>'+esc(a[0])+'</b><small>'+esc(a[1])+'</small></div></div><ul>'+a[2].map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></div>'}).join('');
   }
   T.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=t[0];b.onclick=function(){show(i)};tabs.appendChild(b)});
   show(0);
@@ -732,6 +759,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     a.href=base+'?text='+encodeURIComponent(t+' (من طرف '+ref+')');
   });
   [].forEach.call(document.querySelectorAll('a.tally-link'),function(a){a.href+= '&m='+encodeURIComponent(ref)});
+})();
+</script>
+<script>
+/* تبويبات «وش يسوي» وزر «باقي الأسئلة». بدون JS يطلع كل شي مفتوح */
+(function(){
+  var box=document.getElementById('dtabs');
+  if(box){
+    var btns=[].slice.call(box.querySelectorAll('[role=tab]'));
+    var panes=btns.map(function(b){return document.getElementById(b.getAttribute('aria-controls'))});
+    var show=function(i,focus){btns.forEach(function(b,j){var on=j===i;b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1;panes[j].hidden=!on});if(focus)btns[i].focus()};
+    btns.forEach(function(b,i){
+      b.addEventListener('click',function(){show(i)});
+      b.addEventListener('keydown',function(e){if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();var d=e.key==='ArrowLeft'?1:-1;show((i+d+btns.length)%btns.length,true)});
+    });
+    var byId=function(){var id=location.hash.slice(1);for(var k=0;k<panes.length;k++)if(panes[k].id===id)return k;return -1};
+    var open=function(){var k=byId();if(k<0)return;show(k);document.getElementById('auto').scrollIntoView()};
+    show(0);open();
+    window.addEventListener('hashchange',open);
+  }
+  var f=document.getElementById('faqList'),m=document.getElementById('faqMore');
+  if(f&&m){f.classList.add('short');m.hidden=false;m.addEventListener('click',function(){f.classList.remove('short');m.hidden=true})}
+  var td=document.getElementById('t-do'),am=document.getElementById('autoMore');
+  if(td&&am){td.classList.add('short');am.addEventListener('click',function(){td.classList.remove('short')})}
 })();
 </script>
 </body>
